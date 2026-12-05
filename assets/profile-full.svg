@@ -80,57 +80,43 @@
       </text>
     </g>
 
-    <!-- 3 Bold La Magadan Color-Blocked 28px Radius Cards -->
-    <!-- Card 01: Coral Orange #FF5F26 with Inline Language Icon Badges -->
+    <!-- 3 Bold La Magadan Color-Blocked 28px Radius Cards (Unified Editorial Structure) -->
+    <!-- Card 01: Coral Orange #FF5F26 -->
     <g class="card-1">
       <rect x="48" y="180" width="258" height="274" rx="28" fill="#FF5F26"/>
       <text x="76" y="218" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12.5" fill="#222222">01</text>
-      <text x="76" y="286" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="30" fill="#222222">Programming</text>
-      <text x="76" y="318" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="30" fill="#222222">Languages</text>
-
-      <!-- Python Icon Pill -->
-      <rect x="76" y="340" width="96" height="32" rx="16" fill="#FFFFFF"/>
-      <path d="M93 347 C89 347, 88 349, 88 351 L93 351 L93 352.5 L87 352.5 C85 352.5, 84 354, 84 356.5 C84 359, 85 361, 88 361 L89.5 361 L89.5 358.5 C89.5 356.5, 91 355, 93 355 L97 355 C98.5 355, 99.5 353.8, 99.5 352 L99.5 349.5 C99.5 347.8, 98 347, 93 347 Z" fill="#3776AB"/>
-      <circle cx="91" cy="349" r="0.9" fill="#FFFFFF"/>
-      <path d="M94.5 363.5 C98.5 363.5, 99.5 361.5, 99.5 359.5 L94.5 359.5 L94.5 358 L100.5 358 C102.5 358, 103.5 356.5, 103.5 354 C103.5 351.5, 102.5 349.5, 99.5 349.5 L98 349.5 L98 352 C98 354, 96.5 355.5, 94.5 355.5 L90.5 355.5 C89 355.5, 88 356.7, 88 358.5 L88 361 C88 362.7, 89.5 363.5, 94.5 363.5 Z" fill="#E9BC3C"/>
-      <circle cx="96.5" cy="361.5" r="0.9" fill="#FFFFFF"/>
-      <text x="112" y="360" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#222222">Python</text>
-
-      <!-- C (Basic) Icon Pill -->
-      <rect x="180" y="340" width="98" height="32" rx="16" fill="#FFFFFF"/>
-      <polygon points="196,348 203,352 203,360 196,364 189,360 189,352" fill="#5C6BC0"/>
-      <text x="196" y="359.5" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">C</text>
-      <text x="210" y="360" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#222222">C (Basic)</text>
-
-      <!-- SQL Icon Pill -->
-      <rect x="76" y="380" width="84" height="32" rx="16" fill="#FFFFFF"/>
-      <ellipse cx="94" cy="390.5" rx="6.5" ry="2.4" fill="#2F6F8F"/>
-      <path d="M87.5 390.5 L87.5 400 C87.5 401.4, 90.4 402.5, 94 402.5 C97.6 402.5, 100.5 401.4, 100.5 400 L100.5 390.5" fill="none" stroke="#2F6F8F" stroke-width="1.4"/>
-      <path d="M87.5 395.5 C87.5 396.9, 90.4 398, 94 398 C97.6 398, 100.5 396.9, 100.5 395.5" fill="none" stroke="#2F6F8F" stroke-width="1.3"/>
-      <text x="108" y="400" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#222222">SQL</text>
-      <text x="76" y="434" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" fill="#222222">Core scripting &amp; relational data.</text>
+      <text x="76" y="274" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="30" fill="#222222">Programming</text>
+      <text x="76" y="306" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="30" fill="#222222">Languages</text>
+      <text x="76" y="336" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" fill="#222222">Core scripting &amp; relational data.</text>
+      <text x="76" y="370" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#222222">—  Python</text>
+      <text x="76" y="394" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#222222">—  C (Basic)</text>
+      <text x="76" y="418" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#222222">—  SQL</text>
     </g>
 
     <!-- Card 02: Marigold Yellow #E9BC3C -->
     <g class="card-2">
       <rect x="321" y="180" width="258" height="274" rx="28" fill="#E9BC3C"/>
       <text x="349" y="218" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12.5" fill="#222222">02</text>
-      <text x="349" y="286" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="30" fill="#222222">Machine</text>
-      <text x="349" y="318" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="30" fill="#222222">Learning</text>
-      <text x="349" y="362" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#222222">Regression · Decision Trees</text>
-      <text x="349" y="384" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#222222">Random Forest · K-Means</text>
-      <text x="349" y="416" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" fill="#222222">Supervised &amp; clustering models.</text>
+      <text x="349" y="274" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="30" fill="#222222">Machine</text>
+      <text x="349" y="306" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="30" fill="#222222">Learning</text>
+      <text x="349" y="336" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" fill="#222222">Supervised &amp; clustering models.</text>
+      <text x="349" y="370" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#222222">—  Regression</text>
+      <text x="349" y="394" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#222222">—  Decision Trees</text>
+      <text x="349" y="418" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#222222">—  Random Forest</text>
+      <text x="349" y="442" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#222222">—  K-Means Clustering</text>
     </g>
 
     <!-- Card 03: Sky Blue #99D0F7 -->
     <g class="card-3">
       <rect x="594" y="180" width="258" height="274" rx="28" fill="#99D0F7"/>
       <text x="622" y="218" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12.5" fill="#222222">03</text>
-      <text x="622" y="286" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="30" fill="#222222">Deep</text>
-      <text x="622" y="318" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="30" fill="#222222">Learning</text>
-      <text x="622" y="362" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#222222">Neural Networks · CNN · RNN</text>
-      <text x="622" y="384" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#222222">Transformers</text>
-      <text x="622" y="416" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" fill="#222222">Multi-layer &amp; attention models.</text>
+      <text x="622" y="274" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="30" fill="#222222">Deep</text>
+      <text x="622" y="306" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="30" fill="#222222">Learning</text>
+      <text x="622" y="336" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" fill="#222222">Multi-layer &amp; attention models.</text>
+      <text x="622" y="370" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#222222">—  Neural Networks</text>
+      <text x="622" y="394" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#222222">—  CNN</text>
+      <text x="622" y="418" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#222222">—  RNN</text>
+      <text x="622" y="442" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#222222">—  Transformers</text>
     </g>
 
     <!-- =====================================================================
