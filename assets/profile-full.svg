@@ -31,6 +31,7 @@
       .p-drift-2 { animation: pillDrift 5.4s ease-in-out 0.6s infinite; }
       .p-drift-3 { animation: pillDrift 5.4s ease-in-out 1.2s infinite; }
       .p-drift-4 { animation: pillDrift 5.4s ease-in-out 1.8s infinite; }
+      .p-drift-5 { animation: pillDrift 5.4s ease-in-out 2.4s infinite; }
 
       .node-1 { transform-origin: 143px 1140px; animation: dotPulse 3.6s ease-in-out 0s infinite; }
       .node-2 { transform-origin: 348px 1140px; animation: dotPulse 3.6s ease-in-out 0.9s infinite; }
@@ -40,7 +41,7 @@
       @media (prefers-reduced-motion: reduce) {
         .intro-rise,
         .card-1, .card-2, .card-3,
-        .p-drift-1, .p-drift-2, .p-drift-3, .p-drift-4,
+        .p-drift-1, .p-drift-2, .p-drift-3, .p-drift-4, .p-drift-5,
         .node-1, .node-2, .node-3, .node-4 {
           animation: none !important;
           transform: none !important;
@@ -237,11 +238,25 @@
       <text x="627" y="849" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">GitHub</text>
     </g>
 
-    <!-- ROW 5: ML Algorithms Summary -->
+    <!-- ROW 5: AI & BI Tools (Ollama, Power BI) -->
     <line x1="312" y1="890" x2="852" y2="890" stroke="#222222" stroke-width="1"/>
-    <text x="312" y="939" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#222222">ML Modeling</text>
-    <text x="488" y="929" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.8" font-weight="500" fill="#444444">Regression · Decision Trees</text>
-    <text x="488" y="949" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.8" font-weight="500" fill="#444444">Random Forest · K-Means Clustering</text>
+    <text x="312" y="939" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#222222">AI &amp; BI Tools</text>
+    <g class="p-drift-5">
+      <!-- Ollama Pill -->
+      <rect x="488" y="912" width="106" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
+      <path d="M505 928 C504 923, 506.5 920.5, 508 924.5 C509.5 924, 511.5 924, 513 924.5 C514.5 920.5, 517 923, 516 928 C517.8 929.5, 518.2 933.5, 516 936.5 C514 939, 507 939, 505 936.5 C502.8 933.5, 503.2 929.5, 505 928 Z" fill="#FFFFFF" stroke="#222222" stroke-width="1.5" stroke-linejoin="round"/>
+      <circle cx="508.3" cy="930.5" r="1.1" fill="#222222"/>
+      <circle cx="512.7" cy="930.5" r="1.1" fill="#222222"/>
+      <ellipse cx="510.5" cy="933.8" rx="2.3" ry="1.5" fill="none" stroke="#222222" stroke-width="1.1"/>
+      <text x="526" y="935" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">Ollama</text>
+
+      <!-- Power BI Pill -->
+      <rect x="606" y="912" width="118" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
+      <rect x="622" y="931" width="4" height="8" rx="1.2" fill="#D68808"/>
+      <rect x="627.5" y="927" width="4" height="12" rx="1.2" fill="#E8A80D"/>
+      <rect x="633" y="923" width="4" height="16" rx="1.2" fill="#F2C811"/>
+      <text x="645" y="935" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">Power BI</text>
+    </g>
     <line x1="312" y1="974" x2="852" y2="974" stroke="#222222" stroke-width="1"/>
 
     <!-- =====================================================================
