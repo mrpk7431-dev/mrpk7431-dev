@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1548" width="100%" role="img" aria-label="Praveenkumar — AI &amp; Data Science Portfolio">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1604" width="100%" role="img" aria-label="Praveenkumar — AI &amp; Data Science Portfolio">
   <defs>
     <clipPath id="pageClip">
-      <rect x="1" y="1" width="898" height="1546" rx="28"/>
+      <rect x="1" y="1" width="898" height="1602" rx="28"/>
     </clipPath>
     <style>
       @keyframes settleUp {
@@ -33,10 +33,10 @@
       .p-drift-4 { animation: pillDrift 5.4s ease-in-out 1.8s infinite; }
       .p-drift-5 { animation: pillDrift 5.4s ease-in-out 2.4s infinite; }
 
-      .node-1 { transform-origin: 143px 1152px; animation: dotPulse 3.6s ease-in-out 0s infinite; }
-      .node-2 { transform-origin: 348px 1152px; animation: dotPulse 3.6s ease-in-out 0.9s infinite; }
-      .node-3 { transform-origin: 552px 1152px; animation: dotPulse 3.6s ease-in-out 1.8s infinite; }
-      .node-4 { transform-origin: 757px 1152px; animation: dotPulse 3.6s ease-in-out 2.7s infinite; }
+      .node-1 { transform-origin: 143px 1208px; animation: dotPulse 3.6s ease-in-out 0s infinite; }
+      .node-2 { transform-origin: 348px 1208px; animation: dotPulse 3.6s ease-in-out 0.9s infinite; }
+      .node-3 { transform-origin: 552px 1208px; animation: dotPulse 3.6s ease-in-out 1.8s infinite; }
+      .node-4 { transform-origin: 757px 1208px; animation: dotPulse 3.6s ease-in-out 2.7s infinite; }
 
       @media (prefers-reduced-motion: reduce) {
         .intro-rise,
@@ -53,9 +53,9 @@
   <!-- CLIPPED CONTINUOUS FULL-PAGE CANVAS -->
   <g clip-path="url(#pageClip)">
     <!-- =====================================================================
-         BAND 1: #FFFFFF ABOUT + 3 SOFT PASTEL EDITORIAL SKILL CARDS
+         BAND 1: #FFFFFF ABOUT + SKILLS HEADING + 3 SOFT PASTEL CARDS
          ===================================================================== -->
-    <rect x="0" y="0" width="900" height="516" fill="#FFFFFF"/>
+    <rect x="0" y="0" width="900" height="572" fill="#FFFFFF"/>
 
     <g class="intro-rise">
       <!-- Asymmetric 2-Column Editorial Intro -->
@@ -80,312 +80,321 @@
       </text>
     </g>
 
+    <!-- Subtle Hairline Seam + Skills Section Heading -->
+    <line x1="48" y1="168" x2="852" y2="168" stroke="#EAEAEA" stroke-width="1"/>
+    <text x="48" y="214" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="34" fill="#222222" letter-spacing="-0.4">
+      Skills
+    </text>
+    <text x="852" y="210" text-anchor="end" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" letter-spacing="1.1" fill="#666666">
+      PROGRAMMING · MACHINE LEARNING · DEEP LEARNING
+    </text>
+
     <!-- Card 01: Soft Pastel Coral Blush #FDE6E1 with White Icon Pills -->
     <g class="card-1">
-      <rect x="48" y="180" width="258" height="286" rx="28" fill="#FDE6E1" stroke="#F3CCC3" stroke-width="1"/>
-      <text x="72" y="214" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#555555">01</text>
-      <circle cx="278" cy="210" r="4.5" fill="#FF5F26"/>
-      <text x="72" y="254" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="28" fill="#222222">Programming</text>
-      <text x="72" y="284" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="28" fill="#222222">Languages</text>
+      <rect x="48" y="236" width="258" height="286" rx="28" fill="#FDE6E1" stroke="#F3CCC3" stroke-width="1"/>
+      <text x="72" y="270" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#555555">01</text>
+      <circle cx="278" cy="266" r="4.5" fill="#FF5F26"/>
+      <text x="72" y="310" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="28" fill="#222222">Programming</text>
+      <text x="72" y="340" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="28" fill="#222222">Languages</text>
 
       <!-- Python Icon Pill -->
-      <rect x="72" y="308" width="96" height="34" rx="17" fill="#FFFFFF" stroke="#EED0C8"/>
-      <path d="M90 316 C86 316, 85 318, 85 320 L90 320 L90 321.5 L84 321.5 C82 321.5, 81 323, 81 325.5 C81 328, 82 330, 85 330 L86.5 330 L86.5 327.5 C86.5 325.5, 88 324, 90 324 L94 324 C95.5 324, 96.5 322.8, 96.5 321 L96.5 318.5 C96.5 316.8, 95 316, 90 316 Z" fill="#3776AB"/>
-      <circle cx="88" cy="318" r="0.9" fill="#FFFFFF"/>
-      <path d="M91.5 332.5 C95.5 332.5, 96.5 330.5, 96.5 328.5 L91.5 328.5 L91.5 327 L97.5 327 C99.5 327, 100.5 325.5, 100.5 323 C100.5 320.5, 99.5 318.5, 96.5 318.5 L95 318.5 L95 321 C95 323, 93.5 324.5, 91.5 324.5 L87.5 324.5 C86 324.5, 85 325.7, 85 327.5 L85 330 C85 331.7, 86.5 332.5, 91.5 332.5 Z" fill="#E9BC3C"/>
-      <circle cx="93.5" cy="330.5" r="0.9" fill="#FFFFFF"/>
-      <text x="108" y="329" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#222222">Python</text>
+      <rect x="72" y="364" width="96" height="34" rx="17" fill="#FFFFFF" stroke="#EED0C8"/>
+      <path d="M90 372 C86 372, 85 374, 85 376 L90 376 L90 377.5 L84 377.5 C82 377.5, 81 379, 81 381.5 C81 384, 82 386, 85 386 L86.5 386 L86.5 383.5 C86.5 381.5, 88 380, 90 380 L94 380 C95.5 380, 96.5 378.8, 96.5 377 L96.5 374.5 C96.5 372.8, 95 372, 90 372 Z" fill="#3776AB"/>
+      <circle cx="88" cy="374" r="0.9" fill="#FFFFFF"/>
+      <path d="M91.5 388.5 C95.5 388.5, 96.5 386.5, 96.5 384.5 L91.5 384.5 L91.5 383 L97.5 383 C99.5 383, 100.5 381.5, 100.5 379 C100.5 376.5, 99.5 374.5, 96.5 374.5 L95 374.5 L95 377 C95 379, 93.5 380.5, 91.5 380.5 L87.5 380.5 C86 380.5, 85 381.7, 85 383.5 L85 386 C85 387.7, 86.5 388.5, 91.5 388.5 Z" fill="#E9BC3C"/>
+      <circle cx="93.5" cy="386.5" r="0.9" fill="#FFFFFF"/>
+      <text x="108" y="385" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#222222">Python</text>
 
       <!-- C (Basic) Icon Pill -->
-      <rect x="176" y="308" width="102" height="34" rx="17" fill="#FFFFFF" stroke="#EED0C8"/>
-      <polygon points="193,317 200,321 200,329 193,333 186,329 186,321" fill="#5C6BC0"/>
-      <text x="193" y="328.5" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">C</text>
-      <text x="207" y="329" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#222222">C (Basic)</text>
+      <rect x="176" y="364" width="102" height="34" rx="17" fill="#FFFFFF" stroke="#EED0C8"/>
+      <polygon points="193,373 200,377 200,385 193,389 186,385 186,377" fill="#5C6BC0"/>
+      <text x="193" y="384.5" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">C</text>
+      <text x="207" y="385" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#222222">C (Basic)</text>
 
       <!-- SQL Icon Pill -->
-      <rect x="72" y="350" width="84" height="34" rx="17" fill="#FFFFFF" stroke="#EED0C8"/>
-      <ellipse cx="90" cy="361.5" rx="6.5" ry="2.4" fill="#2F6F8F"/>
-      <path d="M83.5 361.5 L83.5 371 C83.5 372.4, 86.4 373.5, 90 373.5 C93.6 373.5, 96.5 372.4, 96.5 371 L96.5 361.5" fill="none" stroke="#2F6F8F" stroke-width="1.4"/>
-      <path d="M83.5 366.5 C83.5 367.9, 86.4 369, 90 369 C93.6 369, 96.5 367.9, 96.5 366.5" fill="none" stroke="#2F6F8F" stroke-width="1.3"/>
-      <text x="104" y="371" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#222222">SQL</text>
+      <rect x="72" y="406" width="84" height="34" rx="17" fill="#FFFFFF" stroke="#EED0C8"/>
+      <ellipse cx="90" cy="417.5" rx="6.5" ry="2.4" fill="#2F6F8F"/>
+      <path d="M83.5 417.5 L83.5 427 C83.5 428.4, 86.4 429.5, 90 429.5 C93.6 429.5, 96.5 428.4, 96.5 427 L96.5 417.5" fill="none" stroke="#2F6F8F" stroke-width="1.4"/>
+      <path d="M83.5 422.5 C83.5 423.9, 86.4 425, 90 425 C93.6 425, 96.5 423.9, 96.5 422.5" fill="none" stroke="#2F6F8F" stroke-width="1.3"/>
+      <text x="104" y="427" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#222222">SQL</text>
 
-      <text x="72" y="442" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" fill="#555555">Core scripting &amp; relational data.</text>
+      <text x="72" y="498" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" fill="#555555">Core scripting &amp; relational data.</text>
     </g>
 
     <!-- Card 02: Soft Pastel Marigold #FFF7E0 with White Skill Pills -->
     <g class="card-2">
-      <rect x="321" y="180" width="258" height="286" rx="28" fill="#FFF7E0" stroke="#EFE0B6" stroke-width="1"/>
-      <text x="345" y="214" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#555555">02</text>
-      <circle cx="551" cy="210" r="4.5" fill="#E9BC3C"/>
-      <text x="345" y="254" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="28" fill="#222222">Machine</text>
-      <text x="345" y="284" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="28" fill="#222222">Learning</text>
+      <rect x="321" y="236" width="258" height="286" rx="28" fill="#FFF7E0" stroke="#EFE0B6" stroke-width="1"/>
+      <text x="345" y="270" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#555555">02</text>
+      <circle cx="551" cy="266" r="4.5" fill="#E9BC3C"/>
+      <text x="345" y="310" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="28" fill="#222222">Machine</text>
+      <text x="345" y="340" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="28" fill="#222222">Learning</text>
 
       <!-- Regression Pill -->
-      <rect x="345" y="308" width="96" height="32" rx="16" fill="#FFFFFF" stroke="#EADCB3"/>
-      <polyline points="355,328 360,324 364,326 369,319" fill="none" stroke="#D49A1A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="375" y="328" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#222222">Regression</text>
+      <rect x="345" y="364" width="96" height="32" rx="16" fill="#FFFFFF" stroke="#EADCB3"/>
+      <polyline points="355,384 360,380 364,382 369,375" fill="none" stroke="#D49A1A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="375" y="384" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#222222">Regression</text>
 
       <!-- Decision Trees Pill -->
-      <rect x="447" y="308" width="114" height="32" rx="16" fill="#FFFFFF" stroke="#EADCB3"/>
-      <circle cx="462" cy="319" r="1.8" fill="#D49A1A"/>
-      <line x1="462" y1="321" x2="458" y2="327" stroke="#D49A1A" stroke-width="1.3"/>
-      <line x1="462" y1="321" x2="466" y2="327" stroke="#D49A1A" stroke-width="1.3"/>
-      <circle cx="458" cy="328" r="1.6" fill="#D49A1A"/>
-      <circle cx="466" cy="328" r="1.6" fill="#D49A1A"/>
-      <text x="473" y="328" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#222222">Decision Trees</text>
+      <rect x="447" y="364" width="114" height="32" rx="16" fill="#FFFFFF" stroke="#EADCB3"/>
+      <circle cx="462" cy="375" r="1.8" fill="#D49A1A"/>
+      <line x1="462" y1="377" x2="458" y2="383" stroke="#D49A1A" stroke-width="1.3"/>
+      <line x1="462" y1="377" x2="466" y2="383" stroke="#D49A1A" stroke-width="1.3"/>
+      <circle cx="458" cy="384" r="1.6" fill="#D49A1A"/>
+      <circle cx="466" cy="384" r="1.6" fill="#D49A1A"/>
+      <text x="473" y="384" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#222222">Decision Trees</text>
 
       <!-- Random Forest Pill -->
-      <rect x="345" y="348" width="116" height="32" rx="16" fill="#FFFFFF" stroke="#EADCB3"/>
-      <circle cx="359" cy="360" r="2.2" fill="#5D7352"/>
-      <circle cx="364" cy="364" r="2.2" fill="#D49A1A"/>
-      <circle cx="357" cy="367" r="2.2" fill="#D49A1A"/>
-      <text x="372" y="368" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#222222">Random Forest</text>
+      <rect x="345" y="404" width="116" height="32" rx="16" fill="#FFFFFF" stroke="#EADCB3"/>
+      <circle cx="359" cy="416" r="2.2" fill="#5D7352"/>
+      <circle cx="364" cy="420" r="2.2" fill="#D49A1A"/>
+      <circle cx="357" cy="423" r="2.2" fill="#D49A1A"/>
+      <text x="372" y="424" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#222222">Random Forest</text>
 
       <!-- K-Means Clustering Pill -->
-      <rect x="345" y="388" width="146" height="32" rx="16" fill="#FFFFFF" stroke="#EADCB3"/>
-      <circle cx="359" cy="401" r="2" fill="#FF5F26"/>
-      <circle cx="365" cy="406" r="2" fill="#3499CD"/>
-      <circle cx="359" cy="408" r="1.8" fill="#E9BC3C"/>
-      <text x="372" y="408" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#222222">K-Means Clustering</text>
+      <rect x="345" y="444" width="146" height="32" rx="16" fill="#FFFFFF" stroke="#EADCB3"/>
+      <circle cx="359" cy="457" r="2" fill="#FF5F26"/>
+      <circle cx="365" cy="462" r="2" fill="#3499CD"/>
+      <circle cx="359" cy="464" r="1.8" fill="#E9BC3C"/>
+      <text x="372" y="464" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#222222">K-Means Clustering</text>
 
-      <text x="345" y="442" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" fill="#555555">Supervised &amp; clustering models.</text>
+      <text x="345" y="498" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" fill="#555555">Supervised &amp; clustering models.</text>
     </g>
 
     <!-- Card 03: Soft Pastel Sky Blue #EAF5FD with White Skill Pills -->
     <g class="card-3">
-      <rect x="594" y="180" width="258" height="286" rx="28" fill="#EAF5FD" stroke="#CBE3F4" stroke-width="1"/>
-      <text x="618" y="214" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#555555">03</text>
-      <circle cx="824" cy="210" r="4.5" fill="#99D0F7"/>
-      <text x="618" y="254" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="28" fill="#222222">Deep</text>
-      <text x="618" y="284" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="28" fill="#222222">Learning</text>
+      <rect x="594" y="236" width="258" height="286" rx="28" fill="#EAF5FD" stroke="#CBE3F4" stroke-width="1"/>
+      <text x="618" y="270" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#555555">03</text>
+      <circle cx="824" cy="266" r="4.5" fill="#99D0F7"/>
+      <text x="618" y="310" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="28" fill="#222222">Deep</text>
+      <text x="618" y="340" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="28" fill="#222222">Learning</text>
 
       <!-- Neural Networks Pill -->
-      <rect x="618" y="308" width="132" height="32" rx="16" fill="#FFFFFF" stroke="#CBE1F2"/>
-      <circle cx="631" cy="321" r="1.7" fill="#3499CD"/>
-      <circle cx="631" cy="327" r="1.7" fill="#3499CD"/>
-      <circle cx="638" cy="324" r="1.9" fill="#FF5F26"/>
-      <line x1="632.5" y1="321.5" x2="636.5" y2="323.5" stroke="#8EBCE0" stroke-width="1.1"/>
-      <line x1="632.5" y1="326.5" x2="636.5" y2="324.5" stroke="#8EBCE0" stroke-width="1.1"/>
-      <text x="645" y="328" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#222222">Neural Networks</text>
+      <rect x="618" y="364" width="132" height="32" rx="16" fill="#FFFFFF" stroke="#CBE1F2"/>
+      <circle cx="631" cy="377" r="1.7" fill="#3499CD"/>
+      <circle cx="631" cy="383" r="1.7" fill="#3499CD"/>
+      <circle cx="638" cy="380" r="1.9" fill="#FF5F26"/>
+      <line x1="632.5" y1="377.5" x2="636.5" y2="379.5" stroke="#8EBCE0" stroke-width="1.1"/>
+      <line x1="632.5" y1="382.5" x2="636.5" y2="380.5" stroke="#8EBCE0" stroke-width="1.1"/>
+      <text x="645" y="384" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#222222">Neural Networks</text>
 
       <!-- CNN Pill -->
-      <rect x="758" y="308" width="68" height="32" rx="16" fill="#FFFFFF" stroke="#CBE1F2"/>
-      <rect x="770" y="319" width="4.5" height="4.5" rx="1" fill="#3499CD"/>
-      <rect x="775.5" y="319" width="4.5" height="4.5" rx="1" fill="#99D0F7"/>
-      <rect x="770" y="324.5" width="4.5" height="4.5" rx="1" fill="#99D0F7"/>
-      <rect x="775.5" y="324.5" width="4.5" height="4.5" rx="1" fill="#3499CD"/>
-      <text x="786" y="328" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#222222">CNN</text>
+      <rect x="758" y="364" width="68" height="32" rx="16" fill="#FFFFFF" stroke="#CBE1F2"/>
+      <rect x="770" y="375" width="4.5" height="4.5" rx="1" fill="#3499CD"/>
+      <rect x="775.5" y="375" width="4.5" height="4.5" rx="1" fill="#99D0F7"/>
+      <rect x="770" y="380.5" width="4.5" height="4.5" rx="1" fill="#99D0F7"/>
+      <rect x="775.5" y="380.5" width="4.5" height="4.5" rx="1" fill="#3499CD"/>
+      <text x="786" y="384" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#222222">CNN</text>
 
       <!-- RNN Pill -->
-      <rect x="618" y="348" width="68" height="32" rx="16" fill="#FFFFFF" stroke="#CBE1F2"/>
-      <path d="M631 364 A5 5 0 1 1 638 364" fill="none" stroke="#3499CD" stroke-width="1.5" stroke-linecap="round"/>
-      <circle cx="638" cy="364" r="1.5" fill="#FF5F26"/>
-      <text x="646" y="368" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#222222">RNN</text>
+      <rect x="618" y="404" width="68" height="32" rx="16" fill="#FFFFFF" stroke="#CBE1F2"/>
+      <path d="M631 420 A5 5 0 1 1 638 420" fill="none" stroke="#3499CD" stroke-width="1.5" stroke-linecap="round"/>
+      <circle cx="638" cy="420" r="1.5" fill="#FF5F26"/>
+      <text x="646" y="424" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#222222">RNN</text>
 
       <!-- Transformers Pill -->
-      <rect x="694" y="348" width="114" height="32" rx="16" fill="#FFFFFF" stroke="#CBE1F2"/>
-      <circle cx="707" cy="364" r="2" fill="#3499CD"/>
-      <circle cx="715" cy="360" r="1.6" fill="#FF5F26"/>
-      <circle cx="715" cy="368" r="1.6" fill="#E9BC3C"/>
-      <line x1="708.5" y1="363.2" x2="713.5" y2="360.8" stroke="#8EBCE0" stroke-width="1.1"/>
-      <line x1="708.5" y1="364.8" x2="713.5" y2="367.2" stroke="#8EBCE0" stroke-width="1.1"/>
-      <text x="722" y="368" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#222222">Transformers</text>
+      <rect x="694" y="404" width="114" height="32" rx="16" fill="#FFFFFF" stroke="#CBE1F2"/>
+      <circle cx="707" cy="420" r="2" fill="#3499CD"/>
+      <circle cx="715" cy="416" r="1.6" fill="#FF5F26"/>
+      <circle cx="715" cy="424" r="1.6" fill="#E9BC3C"/>
+      <line x1="708.5" y1="419.2" x2="713.5" y2="416.8" stroke="#8EBCE0" stroke-width="1.1"/>
+      <line x1="708.5" y1="420.8" x2="713.5" y2="423.2" stroke="#8EBCE0" stroke-width="1.1"/>
+      <text x="722" y="424" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#222222">Transformers</text>
 
-      <text x="618" y="442" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" fill="#555555">Multi-layer &amp; attention models.</text>
+      <text x="618" y="498" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" fill="#555555">Multi-layer &amp; attention models.</text>
     </g>
 
     <!-- =====================================================================
          BAND 2: #F5F5F5 LIBRARIES & TOOLS WITH VECTOR ICON PILLS
          ===================================================================== -->
-    <rect x="0" y="516" width="900" height="512" fill="#F5F5F5"/>
+    <rect x="0" y="572" width="900" height="512" fill="#F5F5F5"/>
 
     <!-- Left Editorial Column -->
-    <text x="48" y="600" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="44" fill="#222222" letter-spacing="-0.5">
+    <text x="48" y="656" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="44" fill="#222222" letter-spacing="-0.5">
       Libraries
     </text>
-    <text x="48" y="646" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="44" fill="#222222" letter-spacing="-0.5">
+    <text x="48" y="702" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="44" fill="#222222" letter-spacing="-0.5">
       &amp; Tools
     </text>
-    <text x="48" y="684" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" fill="#555555">
+    <text x="48" y="740" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" fill="#555555">
       Data science libraries, deep learning
     </text>
-    <text x="48" y="704" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" fill="#555555">
+    <text x="48" y="760" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" fill="#555555">
       frameworks &amp; developer workflow.
     </text>
     <!-- 3 Studio Color Swatch Dots -->
-    <circle cx="56" cy="740" r="7" fill="#FF5F26"/>
-    <circle cx="78" cy="740" r="7" fill="#E9BC3C"/>
-    <circle cx="100" cy="740" r="7" fill="#99D0F7"/>
+    <circle cx="56" cy="796" r="7" fill="#FF5F26"/>
+    <circle cx="78" cy="796" r="7" fill="#E9BC3C"/>
+    <circle cx="100" cy="796" r="7" fill="#99D0F7"/>
 
     <!-- Right Editorial Column: La Magadan 1px solid #222 Rows + Crisp Tool Icon Pills -->
     <!-- ROW 1: Data Analysis (Pandas, NumPy, Matplotlib) -->
-    <line x1="312" y1="558" x2="852" y2="558" stroke="#222222" stroke-width="1"/>
-    <text x="312" y="607" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#222222">Data Analysis</text>
+    <line x1="312" y1="614" x2="852" y2="614" stroke="#222222" stroke-width="1"/>
+    <text x="312" y="663" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#222222">Data Analysis</text>
     <g class="p-drift-1">
       <!-- Pandas Pill -->
-      <rect x="488" y="580" width="108" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
-      <rect x="504" y="591" width="4" height="15" rx="1.5" fill="#150458"/>
-      <rect x="510" y="595" width="4" height="11" rx="1.5" fill="#E70488"/>
-      <rect x="516" y="589" width="4" height="17" rx="1.5" fill="#FFCA00"/>
-      <text x="528" y="603" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">Pandas</text>
+      <rect x="488" y="636" width="108" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
+      <rect x="504" y="647" width="4" height="15" rx="1.5" fill="#150458"/>
+      <rect x="510" y="651" width="4" height="11" rx="1.5" fill="#E70488"/>
+      <rect x="516" y="645" width="4" height="17" rx="1.5" fill="#FFCA00"/>
+      <text x="528" y="659" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">Pandas</text>
 
       <!-- NumPy Pill -->
-      <rect x="606" y="580" width="108" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
-      <polygon points="627,590 635,594 627,598 619,594" fill="#4DABCF"/>
-      <polygon points="619,595.5 626.5,599.5 626.5,607.5 619,603.5" fill="#4D77CF"/>
-      <polygon points="635,595.5 627.5,599.5 627.5,607.5 635,603.5" fill="#3259A8"/>
-      <text x="643" y="603" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">NumPy</text>
+      <rect x="606" y="636" width="108" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
+      <polygon points="627,646 635,650 627,654 619,650" fill="#4DABCF"/>
+      <polygon points="619,651.5 626.5,655.5 626.5,663.5 619,659.5" fill="#4D77CF"/>
+      <polygon points="635,651.5 627.5,655.5 627.5,663.5 635,659.5" fill="#3259A8"/>
+      <text x="643" y="659" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">NumPy</text>
 
       <!-- Matplotlib Pill -->
-      <rect x="724" y="580" width="128" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
-      <circle cx="745" cy="599" r="8.5" fill="#FAF1DC" stroke="#11557C" stroke-width="1.4"/>
-      <path d="M745 599 L745 590.5 A8.5 8.5 0 0 1 753 602 Z" fill="#FF5F26"/>
-      <path d="M745 599 L753 602 A8.5 8.5 0 0 1 739 605.5 Z" fill="#5D7352"/>
-      <text x="760" y="603" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">Matplotlib</text>
+      <rect x="724" y="636" width="128" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
+      <circle cx="745" cy="655" r="8.5" fill="#FAF1DC" stroke="#11557C" stroke-width="1.4"/>
+      <path d="M745 655 L745 646.5 A8.5 8.5 0 0 1 753 658 Z" fill="#FF5F26"/>
+      <path d="M745 655 L753 658 A8.5 8.5 0 0 1 739 661.5 Z" fill="#5D7352"/>
+      <text x="760" y="659" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">Matplotlib</text>
     </g>
 
     <!-- ROW 2: ML & DL (Scikit-learn, TensorFlow, PyTorch) -->
-    <line x1="312" y1="644" x2="852" y2="644" stroke="#222222" stroke-width="1"/>
-    <text x="312" y="693" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#222222">ML &amp; DL</text>
+    <line x1="312" y1="700" x2="852" y2="700" stroke="#222222" stroke-width="1"/>
+    <text x="312" y="749" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#222222">ML &amp; DL</text>
     <g class="p-drift-2">
       <!-- Scikit-learn Pill -->
-      <rect x="488" y="666" width="122" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
-      <ellipse cx="508" cy="685" rx="9" ry="6.5" transform="rotate(-22 508 685)" fill="#F7931E"/>
-      <circle cx="513" cy="682.5" r="4.2" fill="#3499CD"/>
-      <path d="M501.5 686.5 C504.5 689, 510 689.5, 514 687" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round"/>
-      <text x="524" y="689" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#222222">Scikit-learn</text>
+      <rect x="488" y="722" width="122" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
+      <ellipse cx="508" cy="741" rx="9" ry="6.5" transform="rotate(-22 508 741)" fill="#F7931E"/>
+      <circle cx="513" cy="738.5" r="4.2" fill="#3499CD"/>
+      <path d="M501.5 742.5 C504.5 745, 510 745.5, 514 743" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round"/>
+      <text x="524" y="745" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#222222">Scikit-learn</text>
 
       <!-- TensorFlow Pill -->
-      <rect x="618" y="666" width="124" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
-      <path d="M639 676 L647 680.5 L647 685 L642 682 L642 693 L639 694.5 Z" fill="#FF6F00"/>
-      <path d="M637.5 676 L629.5 680.5 L629.5 685 L634.5 682 L634.5 693 L637.5 694.5 Z" fill="#FFA800"/>
-      <text x="655" y="689" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#222222">TensorFlow</text>
+      <rect x="618" y="722" width="124" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
+      <path d="M639 732 L647 736.5 L647 741 L642 738 L642 749 L639 750.5 Z" fill="#FF6F00"/>
+      <path d="M637.5 732 L629.5 736.5 L629.5 741 L634.5 738 L634.5 749 L637.5 750.5 Z" fill="#FFA800"/>
+      <text x="655" y="745" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#222222">TensorFlow</text>
 
       <!-- PyTorch Pill -->
-      <rect x="750" y="666" width="102" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
-      <path d="M769 677 C764.5 681, 762.5 685, 764 689.5 C765.5 693.5, 770 695, 773.5 692.5 C776.5 690.5, 776.5 685, 773 682" fill="none" stroke="#EE4C2C" stroke-width="2.1" stroke-linecap="round"/>
-      <circle cx="771.5" cy="677.5" r="1.7" fill="#EE4C2C"/>
-      <text x="783" y="689" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#222222">PyTorch</text>
+      <rect x="750" y="722" width="102" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
+      <path d="M769 733 C764.5 737, 762.5 741, 764 745.5 C765.5 749.5, 770 751, 773.5 748.5 C776.5 746.5, 776.5 741, 773 738" fill="none" stroke="#EE4C2C" stroke-width="2.1" stroke-linecap="round"/>
+      <circle cx="771.5" cy="733.5" r="1.7" fill="#EE4C2C"/>
+      <text x="783" y="745" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#222222">PyTorch</text>
     </g>
 
     <!-- ROW 3: Environments (VS Code, Jupyter Notebook) -->
-    <line x1="312" y1="730" x2="852" y2="730" stroke="#222222" stroke-width="1"/>
-    <text x="312" y="779" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#222222">Environments</text>
+    <line x1="312" y1="786" x2="852" y2="786" stroke="#222222" stroke-width="1"/>
+    <text x="312" y="835" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#222222">Environments</text>
     <g class="p-drift-3">
       <!-- VS Code Pill -->
-      <rect x="488" y="752" width="116" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
-      <path d="M510 762 L516 764.8 L516 777.2 L510 780 L503 773 L510 768.5 Z" fill="#007ACC"/>
-      <path d="M503 766.5 L510 773 L503 775.5 Z" fill="#1F9CF0"/>
-      <text x="524" y="775" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">VS Code</text>
+      <rect x="488" y="808" width="116" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
+      <path d="M510 818 L516 820.8 L516 833.2 L510 836 L503 829 L510 824.5 Z" fill="#007ACC"/>
+      <path d="M503 822.5 L510 829 L503 831.5 Z" fill="#1F9CF0"/>
+      <text x="524" y="831" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">VS Code</text>
 
       <!-- Jupyter Notebook Pill -->
-      <rect x="616" y="752" width="176" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
-      <ellipse cx="639" cy="771" rx="8.5" ry="4.2" fill="none" stroke="#F37626" stroke-width="1.8"/>
-      <circle cx="647" cy="764.5" r="1.8" fill="#767677"/>
-      <circle cx="631" cy="777.5" r="1.6" fill="#767677"/>
-      <text x="655" y="775" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">Jupyter Notebook</text>
+      <rect x="616" y="808" width="176" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
+      <ellipse cx="639" cy="827" rx="8.5" ry="4.2" fill="none" stroke="#F37626" stroke-width="1.8"/>
+      <circle cx="647" cy="820.5" r="1.8" fill="#767677"/>
+      <circle cx="631" cy="833.5" r="1.6" fill="#767677"/>
+      <text x="655" y="831" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">Jupyter Notebook</text>
     </g>
 
     <!-- ROW 4: Version Control (Git, GitHub) -->
-    <line x1="312" y1="816" x2="852" y2="816" stroke="#222222" stroke-width="1"/>
-    <text x="312" y="865" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#222222">Version Control</text>
+    <line x1="312" y1="872" x2="852" y2="872" stroke="#222222" stroke-width="1"/>
+    <text x="312" y="921" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#222222">Version Control</text>
     <g class="p-drift-4">
       <!-- Git Pill -->
-      <rect x="488" y="838" width="90" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
-      <line x1="507" y1="850" x2="507" y2="864" stroke="#F05032" stroke-width="1.8"/>
-      <path d="M507 854.5 L514 859 L514 864" fill="none" stroke="#F05032" stroke-width="1.8"/>
-      <circle cx="507" cy="850" r="2.2" fill="#F05032"/>
-      <circle cx="507" cy="864" r="2.2" fill="#F05032"/>
-      <circle cx="514" cy="864" r="2.2" fill="#F05032"/>
-      <text x="524" y="861" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">Git</text>
+      <rect x="488" y="894" width="90" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
+      <line x1="507" y1="906" x2="507" y2="920" stroke="#F05032" stroke-width="1.8"/>
+      <path d="M507 910.5 L514 915 L514 920" fill="none" stroke="#F05032" stroke-width="1.8"/>
+      <circle cx="507" cy="906" r="2.2" fill="#F05032"/>
+      <circle cx="507" cy="920" r="2.2" fill="#F05032"/>
+      <circle cx="514" cy="920" r="2.2" fill="#F05032"/>
+      <text x="524" y="917" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">Git</text>
 
       <!-- GitHub Pill -->
-      <rect x="590" y="838" width="114" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
-      <circle cx="611" cy="857" r="8.5" fill="#222222"/>
-      <path d="M608 861.5 L608 858.8 C605.5 858.8, 605.5 854.5, 608 853.8 C608 852.2, 608.8 852.2, 609.6 853 C610.4 852.6, 612 852.6, 612.8 853 C613.6 852.2, 614.4 852.2, 614.4 853.8 C616.8 854.5, 616.8 858.8, 614.4 858.8 L614.4 861.5" fill="#FFFFFF"/>
-      <text x="627" y="861" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">GitHub</text>
+      <rect x="590" y="894" width="114" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
+      <circle cx="611" cy="913" r="8.5" fill="#222222"/>
+      <path d="M608 917.5 L608 914.8 C605.5 914.8, 605.5 910.5, 608 909.8 C608 908.2, 608.8 908.2, 609.6 909 C610.4 908.6, 612 908.6, 612.8 909 C613.6 908.2, 614.4 908.2, 614.4 909.8 C616.8 910.5, 616.8 914.8, 614.4 914.8 L614.4 917.5" fill="#FFFFFF"/>
+      <text x="627" y="917" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">GitHub</text>
     </g>
 
     <!-- ROW 5: AI & BI Tools (Ollama, Power BI) -->
-    <line x1="312" y1="902" x2="852" y2="902" stroke="#222222" stroke-width="1"/>
-    <text x="312" y="951" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#222222">AI &amp; BI Tools</text>
+    <line x1="312" y1="958" x2="852" y2="958" stroke="#222222" stroke-width="1"/>
+    <text x="312" y="1007" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#222222">AI &amp; BI Tools</text>
     <g class="p-drift-5">
       <!-- Ollama Pill -->
-      <rect x="488" y="924" width="106" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
-      <path d="M505 940 C504 935, 506.5 932.5, 508 936.5 C509.5 936, 511.5 936, 513 936.5 C514.5 932.5, 517 935, 516 940 C517.8 941.5, 518.2 945.5, 516 948.5 C514 951, 507 951, 505 948.5 C502.8 945.5, 503.2 941.5, 505 940 Z" fill="#FFFFFF" stroke="#222222" stroke-width="1.5" stroke-linejoin="round"/>
-      <circle cx="508.3" cy="942.5" r="1.1" fill="#222222"/>
-      <circle cx="512.7" cy="942.5" r="1.1" fill="#222222"/>
-      <ellipse cx="510.5" cy="945.8" rx="2.3" ry="1.5" fill="none" stroke="#222222" stroke-width="1.1"/>
-      <text x="526" y="947" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">Ollama</text>
+      <rect x="488" y="980" width="106" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
+      <path d="M505 996 C504 991, 506.5 988.5, 508 992.5 C509.5 992, 511.5 992, 513 992.5 C514.5 988.5, 517 991, 516 996 C517.8 997.5, 518.2 1001.5, 516 1004.5 C514 1007, 507 1007, 505 1004.5 C502.8 1001.5, 503.2 997.5, 505 996 Z" fill="#FFFFFF" stroke="#222222" stroke-width="1.5" stroke-linejoin="round"/>
+      <circle cx="508.3" cy="998.5" r="1.1" fill="#222222"/>
+      <circle cx="512.7" cy="998.5" r="1.1" fill="#222222"/>
+      <ellipse cx="510.5" cy="1001.8" rx="2.3" ry="1.5" fill="none" stroke="#222222" stroke-width="1.1"/>
+      <text x="526" y="1003" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">Ollama</text>
 
       <!-- Power BI Pill -->
-      <rect x="606" y="924" width="118" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
-      <rect x="622" y="943" width="4" height="8" rx="1.2" fill="#D68808"/>
-      <rect x="627.5" y="939" width="4" height="12" rx="1.2" fill="#E8A80D"/>
-      <rect x="633" y="935" width="4" height="16" rx="1.2" fill="#F2C811"/>
-      <text x="645" y="947" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">Power BI</text>
+      <rect x="606" y="980" width="118" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
+      <rect x="622" y="999" width="4" height="8" rx="1.2" fill="#D68808"/>
+      <rect x="627.5" y="995" width="4" height="12" rx="1.2" fill="#E8A80D"/>
+      <rect x="633" y="991" width="4" height="16" rx="1.2" fill="#F2C811"/>
+      <text x="645" y="1003" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">Power BI</text>
     </g>
-    <line x1="312" y1="986" x2="852" y2="986" stroke="#222222" stroke-width="1"/>
+    <line x1="312" y1="1042" x2="852" y2="1042" stroke="#222222" stroke-width="1"/>
 
     <!-- =====================================================================
          BAND 3: #FFFFFF CURRENT LEARNING FOCUS (4-NODE HORIZONTAL TIMELINE)
          ===================================================================== -->
-    <rect x="0" y="1028" width="900" height="320" fill="#FFFFFF"/>
+    <rect x="0" y="1084" width="900" height="320" fill="#FFFFFF"/>
 
-    <text x="450" y="1094" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="44" fill="#222222" letter-spacing="-0.5">
+    <text x="450" y="1150" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="44" fill="#222222" letter-spacing="-0.5">
       Current Learning Focus
     </text>
 
     <!-- Full-Width Horizontal Timeline Rule -->
-    <line x1="48" y1="1152" x2="852" y2="1152" stroke="#222222" stroke-width="1"/>
+    <line x1="48" y1="1208" x2="852" y2="1208" stroke="#222222" stroke-width="1"/>
 
     <!-- Node 01: Coral Orange #FF5F26 -->
-    <circle class="node-1" cx="143" cy="1152" r="8.5" fill="#FF5F26"/>
-    <text x="143" y="1186" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#555555">01</text>
-    <text x="143" y="1218" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">Machine Learning</text>
-    <text x="143" y="1244" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">Algorithms</text>
-    <text x="143" y="1274" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" fill="#444444">Models &amp; evaluation</text>
+    <circle class="node-1" cx="143" cy="1208" r="8.5" fill="#FF5F26"/>
+    <text x="143" y="1242" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#555555">01</text>
+    <text x="143" y="1274" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">Machine Learning</text>
+    <text x="143" y="1300" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">Algorithms</text>
+    <text x="143" y="1330" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" fill="#444444">Models &amp; evaluation</text>
 
     <!-- Node 02: Marigold Yellow #E9BC3C -->
-    <circle class="node-2" cx="348" cy="1152" r="8.5" fill="#E9BC3C"/>
-    <text x="348" y="1186" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#555555">02</text>
-    <text x="348" y="1218" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">Deep Learning</text>
-    <text x="348" y="1244" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">Fundamentals</text>
-    <text x="348" y="1274" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" fill="#444444">CNN, RNN &amp; Transformers</text>
+    <circle class="node-2" cx="348" cy="1208" r="8.5" fill="#E9BC3C"/>
+    <text x="348" y="1242" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#555555">02</text>
+    <text x="348" y="1274" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">Deep Learning</text>
+    <text x="348" y="1300" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">Fundamentals</text>
+    <text x="348" y="1330" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" fill="#444444">CNN, RNN &amp; Transformers</text>
 
     <!-- Node 03: Sky Blue #99D0F7 -->
-    <circle class="node-3" cx="552" cy="1152" r="8.5" fill="#99D0F7"/>
-    <text x="552" y="1186" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#555555">03</text>
-    <text x="552" y="1218" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">Real-world AI</text>
-    <text x="552" y="1244" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">Problem Solving</text>
-    <text x="552" y="1274" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" fill="#444444">Practical data workflows</text>
+    <circle class="node-3" cx="552" cy="1208" r="8.5" fill="#99D0F7"/>
+    <text x="552" y="1242" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#555555">03</text>
+    <text x="552" y="1274" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">Real-world AI</text>
+    <text x="552" y="1300" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">Problem Solving</text>
+    <text x="552" y="1330" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" fill="#444444">Practical data workflows</text>
 
     <!-- Node 04: Charcoal #222222 -->
-    <circle class="node-4" cx="757" cy="1152" r="8.5" fill="#222222"/>
-    <text x="757" y="1186" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#555555">04</text>
-    <text x="757" y="1218" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">Industry-oriented</text>
-    <text x="757" y="1244" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">AI Projects</text>
-    <text x="757" y="1274" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" fill="#444444">Reproducible builds</text>
+    <circle class="node-4" cx="757" cy="1208" r="8.5" fill="#222222"/>
+    <text x="757" y="1242" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#555555">04</text>
+    <text x="757" y="1274" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">Industry-oriented</text>
+    <text x="757" y="1300" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">AI Projects</text>
+    <text x="757" y="1330" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" fill="#444444">Reproducible builds</text>
 
     <!-- =====================================================================
          BAND 4: #FDE6E1 DAY-MODE BLUSH CLOSING BAND
          ===================================================================== -->
-    <rect x="0" y="1348" width="900" height="200" fill="#FDE6E1"/>
-    <text x="450" y="1412" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="38" fill="#222222" letter-spacing="-0.4">
+    <rect x="0" y="1404" width="900" height="200" fill="#FDE6E1"/>
+    <text x="450" y="1468" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="38" fill="#222222" letter-spacing="-0.4">
       Every model starts with curiosity &amp; clear thinking
     </text>
-    <text x="450" y="1446" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" fill="#444444">
+    <text x="450" y="1502" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" fill="#444444">
       Praveenkumar  ·  Artificial Intelligence &amp; Data Science
     </text>
 
     <!-- Two La Magadan Pill Badges -->
-    <rect x="266" y="1470" width="176" height="38" rx="19" fill="#222222"/>
-    <text x="354" y="1493" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#FFFFFF">Python · ML · DL</text>
+    <rect x="266" y="1526" width="176" height="38" rx="19" fill="#222222"/>
+    <text x="354" y="1549" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#FFFFFF">Python · ML · DL</text>
 
-    <rect x="456" y="1470" width="176" height="38" rx="19" fill="none" stroke="#222222" stroke-width="1.2"/>
-    <text x="544" y="1493" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">Always Learning</text>
+    <rect x="456" y="1526" width="176" height="38" rx="19" fill="none" stroke="#222222" stroke-width="1.2"/>
+    <text x="544" y="1549" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">Always Learning</text>
   </g>
 
   <!-- Subtle Outer Canvas Border -->
-  <rect x="1" y="1" width="898" height="1546" rx="28" fill="none" stroke="#E0E0E0" stroke-width="1.2"/>
+  <rect x="1" y="1" width="898" height="1602" rx="28" fill="none" stroke="#E0E0E0" stroke-width="1.2"/>
 </svg>
