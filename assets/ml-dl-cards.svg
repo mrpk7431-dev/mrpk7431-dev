@@ -1,28 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 264" width="100%" role="img" aria-label="Machine Learning and Deep Learning Skills">
   <defs>
     <style>
-      @keyframes cardEnter {
-        0% { opacity: 0; transform: translateY(16px); }
-        100% { opacity: 1; transform: translateY(0); }
+      @keyframes gentleSettle {
+        0% { transform: translateY(6px); }
+        100% { transform: translateY(0); }
       }
-      @keyframes rowReveal {
-        0% { opacity: 0; transform: translateX(-8px); }
-        100% { opacity: 1; transform: translateX(0); }
-      }
-      @keyframes drawLine {
-        0% { stroke-dashoffset: 384; }
-        100% { stroke-dashoffset: 0; }
-      }
-      .card-left { opacity: 0; animation: cardEnter 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.05s forwards; }
-      .card-right { opacity: 0; animation: cardEnter 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.2s forwards; }
-      .line-draw { stroke-dasharray: 384; stroke-dashoffset: 384; animation: drawLine 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.35s forwards; }
-      .r1 { opacity: 0; animation: rowReveal 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.30s forwards; }
-      .r2 { opacity: 0; animation: rowReveal 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.40s forwards; }
-      .r3 { opacity: 0; animation: rowReveal 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.50s forwards; }
-      .r4 { opacity: 0; animation: rowReveal 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.60s forwards; }
+      .card-left { animation: gentleSettle 0.7s cubic-bezier(0.22, 1, 0.36, 1) both; }
+      .card-right { animation: gentleSettle 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.14s both; }
       @media (prefers-reduced-motion: reduce) {
-        .card-left, .card-right, .r1, .r2, .r3, .r4 { animation: none !important; opacity: 1 !important; transform: none !important; }
-        .line-draw { animation: none !important; stroke-dashoffset: 0 !important; }
+        .card-left, .card-right { animation: none !important; transform: none !important; }
       }
     </style>
   </defs>
@@ -36,29 +22,21 @@
 
     <text x="28" y="70" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#1F1D1A">Classical Predictive Models</text>
 
-    <line class="line-draw" x1="28" y1="90" x2="412" y2="90" stroke="#1F1D1A" stroke-opacity="0.12"/>
-    <g class="r1">
-      <text x="28" y="114" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1F1D1A">Regression</text>
-      <text x="412" y="114" text-anchor="end" font-family="SFMono-Regular, Consolas, monospace" font-size="11" fill="#5C554D">Continuous Prediction</text>
-    </g>
+    <line x1="28" y1="90" x2="412" y2="90" stroke="#1F1D1A" stroke-opacity="0.12"/>
+    <text x="28" y="114" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1F1D1A">Regression</text>
+    <text x="412" y="114" text-anchor="end" font-family="SFMono-Regular, Consolas, monospace" font-size="11" fill="#5C554D">Continuous Prediction</text>
 
-    <line class="line-draw" x1="28" y1="130" x2="412" y2="130" stroke="#1F1D1A" stroke-opacity="0.12"/>
-    <g class="r2">
-      <text x="28" y="154" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1F1D1A">Decision Trees</text>
-      <text x="412" y="154" text-anchor="end" font-family="SFMono-Regular, Consolas, monospace" font-size="11" fill="#5C554D">Interpretable Splits</text>
-    </g>
+    <line x1="28" y1="130" x2="412" y2="130" stroke="#1F1D1A" stroke-opacity="0.12"/>
+    <text x="28" y="154" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1F1D1A">Decision Trees</text>
+    <text x="412" y="154" text-anchor="end" font-family="SFMono-Regular, Consolas, monospace" font-size="11" fill="#5C554D">Interpretable Splits</text>
 
-    <line class="line-draw" x1="28" y1="170" x2="412" y2="170" stroke="#1F1D1A" stroke-opacity="0.12"/>
-    <g class="r3">
-      <text x="28" y="194" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1F1D1A">Random Forest</text>
-      <text x="412" y="194" text-anchor="end" font-family="SFMono-Regular, Consolas, monospace" font-size="11" fill="#5C554D">Ensemble Learning</text>
-    </g>
+    <line x1="28" y1="170" x2="412" y2="170" stroke="#1F1D1A" stroke-opacity="0.12"/>
+    <text x="28" y="194" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1F1D1A">Random Forest</text>
+    <text x="412" y="194" text-anchor="end" font-family="SFMono-Regular, Consolas, monospace" font-size="11" fill="#5C554D">Ensemble Learning</text>
 
-    <line class="line-draw" x1="28" y1="210" x2="412" y2="210" stroke="#1F1D1A" stroke-opacity="0.12"/>
-    <g class="r4">
-      <text x="28" y="234" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1F1D1A">K-Means Clustering</text>
-      <text x="412" y="234" text-anchor="end" font-family="SFMono-Regular, Consolas, monospace" font-size="11" fill="#5C554D">Unsupervised Grouping</text>
-    </g>
+    <line x1="28" y1="210" x2="412" y2="210" stroke="#1F1D1A" stroke-opacity="0.12"/>
+    <text x="28" y="234" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1F1D1A">K-Means Clustering</text>
+    <text x="412" y="234" text-anchor="end" font-family="SFMono-Regular, Consolas, monospace" font-size="11" fill="#5C554D">Unsupervised Grouping</text>
   </g>
 
   <!-- Right Card: Deep Learning (Terracotta Tint) -->
@@ -70,28 +48,20 @@
 
     <text x="488" y="70" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#1F1D1A">Neural Architectures</text>
 
-    <line class="line-draw" x1="488" y1="90" x2="872" y2="90" stroke="#1F1D1A" stroke-opacity="0.12"/>
-    <g class="r1">
-      <text x="488" y="114" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1F1D1A">Neural Networks</text>
-      <text x="872" y="114" text-anchor="end" font-family="SFMono-Regular, Consolas, monospace" font-size="11" fill="#5C554D">Foundational Layers</text>
-    </g>
+    <line x1="488" y1="90" x2="872" y2="90" stroke="#1F1D1A" stroke-opacity="0.12"/>
+    <text x="488" y="114" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1F1D1A">Neural Networks</text>
+    <text x="872" y="114" text-anchor="end" font-family="SFMono-Regular, Consolas, monospace" font-size="11" fill="#5C554D">Foundational Layers</text>
 
-    <line class="line-draw" x1="488" y1="130" x2="872" y2="130" stroke="#1F1D1A" stroke-opacity="0.12"/>
-    <g class="r2">
-      <text x="488" y="154" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1F1D1A">CNN</text>
-      <text x="872" y="154" text-anchor="end" font-family="SFMono-Regular, Consolas, monospace" font-size="11" fill="#5C554D">Spatial &amp; Visual Features</text>
-    </g>
+    <line x1="488" y1="130" x2="872" y2="130" stroke="#1F1D1A" stroke-opacity="0.12"/>
+    <text x="488" y="154" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1F1D1A">CNN</text>
+    <text x="872" y="154" text-anchor="end" font-family="SFMono-Regular, Consolas, monospace" font-size="11" fill="#5C554D">Spatial &amp; Visual Features</text>
 
-    <line class="line-draw" x1="488" y1="170" x2="872" y2="170" stroke="#1F1D1A" stroke-opacity="0.12"/>
-    <g class="r3">
-      <text x="488" y="194" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1F1D1A">RNN</text>
-      <text x="872" y="194" text-anchor="end" font-family="SFMono-Regular, Consolas, monospace" font-size="11" fill="#5C554D">Sequential Modeling</text>
-    </g>
+    <line x1="488" y1="170" x2="872" y2="170" stroke="#1F1D1A" stroke-opacity="0.12"/>
+    <text x="488" y="194" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1F1D1A">RNN</text>
+    <text x="872" y="194" text-anchor="end" font-family="SFMono-Regular, Consolas, monospace" font-size="11" fill="#5C554D">Sequential Modeling</text>
 
-    <line class="line-draw" x1="488" y1="210" x2="872" y2="210" stroke="#1F1D1A" stroke-opacity="0.12"/>
-    <g class="r4">
-      <text x="488" y="234" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1F1D1A">Transformers</text>
-      <text x="872" y="234" text-anchor="end" font-family="SFMono-Regular, Consolas, monospace" font-size="11" fill="#5C554D">Attention Mechanisms</text>
-    </g>
+    <line x1="488" y1="210" x2="872" y2="210" stroke="#1F1D1A" stroke-opacity="0.12"/>
+    <text x="488" y="234" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1F1D1A">Transformers</text>
+    <text x="872" y="234" text-anchor="end" font-family="SFMono-Regular, Consolas, monospace" font-size="11" fill="#5C554D">Attention Mechanisms</text>
   </g>
 </svg>

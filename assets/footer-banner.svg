@@ -1,31 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 104" width="100%" role="img" aria-label="Praveenkumar Portfolio Footer">
   <defs>
     <style>
-      @keyframes fadeUp {
-        0% { opacity: 0; transform: translateY(10px); }
-        100% { opacity: 1; transform: translateY(0); }
-      }
       @keyframes softBeat {
         0%, 100% { opacity: 1; }
         50% { opacity: 0.45; }
       }
-      .ft-main { opacity: 0; animation: fadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.1s forwards; }
-      .ft-sub { opacity: 0; animation: fadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.22s forwards; }
-      .ft-mark { opacity: 0; animation: fadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.3s forwards; }
-      .ft-dot { animation: softBeat 3s ease-in-out 1s infinite; }
+      .ft-dot { animation: softBeat 3s ease-in-out infinite; }
       @media (prefers-reduced-motion: reduce) {
-        .ft-main, .ft-sub, .ft-mark, .ft-dot { animation: none !important; opacity: 1 !important; transform: none !important; }
+        .ft-dot { animation: none !important; opacity: 1 !important; }
       }
     </style>
   </defs>
   <rect x="1" y="1" width="898" height="102" rx="20" fill="#F2EBE1" stroke="#1F1D1A" stroke-opacity="0.14" stroke-width="1.2"/>
-  <text class="ft-main" x="36" y="46" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#1F1D1A">
+  <text x="36" y="46" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#1F1D1A">
     Always eager to explore new <tspan font-style="italic" fill="#D95D39">AI challenges</tspan> &amp; grow through practice.
   </text>
-  <text class="ft-sub" x="36" y="74" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#5C554D">
+  <text x="36" y="74" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#5C554D">
     Artificial Intelligence &amp; Data Science · Python · Machine Learning · Deep Learning
   </text>
-  <text class="ft-mark" x="864" y="58" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#1F1D1A">
+  <text x="864" y="58" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#1F1D1A">
     praveenkumar<tspan class="ft-dot" font-style="italic" fill="#D95D39">.</tspan>
   </text>
 </svg>
