@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 310" width="100%" role="img" aria-label="Praveenkumar - AI and Data Science Undergraduate">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 326" width="100%" role="img" aria-label="Praveenkumar - AI and Data Science Undergraduate">
   <defs>
     <linearGradient id="warmGlow" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#FAF6F0"/>
@@ -10,7 +10,7 @@
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="cardClip">
-      <rect x="1" y="1" width="898" height="308" rx="22"/>
+      <rect x="1" y="1" width="898" height="324" rx="22"/>
     </clipPath>
     <style>
       @keyframes settleUp {
@@ -52,12 +52,12 @@
   </defs>
 
   <!-- Main Editorial Canvas Card -->
-  <rect x="1" y="1" width="898" height="308" rx="22" fill="url(#warmGlow)" stroke="#1F1D1A" stroke-opacity="0.14" stroke-width="1.2"/>
+  <rect x="1" y="1" width="898" height="324" rx="22" fill="url(#warmGlow)" stroke="#1F1D1A" stroke-opacity="0.14" stroke-width="1.2"/>
 
   <!-- Subtle Ambient Editorial Sheen -->
   <g clip-path="url(#cardClip)">
     <g transform="skewX(-18)">
-      <rect class="sheen" x="0" y="0" width="260" height="310" fill="url(#softSheen)"/>
+      <rect class="sheen" x="0" y="0" width="260" height="326" fill="url(#softSheen)"/>
     </g>
   </g>
 
@@ -68,26 +68,29 @@
   <text x="852" y="44" text-anchor="end" font-family="SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="1.1" fill="#7B7267">PORTFOLIO · PRAVEENKUMAR</text>
   <line x1="48" y1="64" x2="852" y2="64" stroke="#1F1D1A" stroke-opacity="0.12" stroke-width="1"/>
 
-  <!-- Editorial Headline (Always Visible) -->
-  <text class="anim-h1" x="48" y="120" font-family="Georgia, 'Times New Roman', serif" font-size="40" fill="#1F1D1A" letter-spacing="-0.4">
+  <!-- Editorial Headline -->
+  <text class="anim-h1" x="48" y="118" font-family="Georgia, 'Times New Roman', serif" font-size="40" fill="#1F1D1A" letter-spacing="-0.4">
     I’m <tspan font-weight="bold">Praveenkumar</tspan>,
   </text>
-  <text class="anim-h2" x="48" y="168" font-family="Georgia, 'Times New Roman', serif" font-size="36" fill="#1F1D1A" letter-spacing="-0.3">
+  <text class="anim-h2" x="48" y="164" font-family="Georgia, 'Times New Roman', serif" font-size="35" fill="#1F1D1A" letter-spacing="-0.3">
     building <tspan font-style="italic" fill="#D95D39">practical, human-centered</tspan> AI.
   </text>
 
-  <!-- Clean Supporting Copy -->
+  <!-- Complete Bio Copy -->
   <g class="anim-bio">
-    <text x="48" y="208" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" fill="#5C554D">
-      Undergraduate student pursuing Artificial Intelligence &amp; Data Science — grounded in machine learning
+    <text x="48" y="203" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.8" fill="#5C554D">
+      An enthusiastic undergraduate student pursuing Artificial Intelligence and Data Science, with a solid foundation
     </text>
-    <text x="48" y="229" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" fill="#5C554D">
-      concepts, data analysis, and Python programming.
+    <text x="48" y="223" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.8" fill="#5C554D">
+      in machine learning concepts, data analysis, and Python programming — passionate about practical AI solutions
+    </text>
+    <text x="48" y="243" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.8" fill="#5C554D">
+      and continuously improving technical and problem-solving skills.
     </text>
   </g>
 
   <!-- Minimal Discipline Pills -->
-  <g transform="translate(48, 254)">
+  <g transform="translate(48, 270)">
     <g class="anim-p1">
       <rect x="0" y="0" width="114" height="30" rx="15" fill="#DFA02C" fill-opacity="0.16" stroke="#1F1D1A" stroke-opacity="0.13"/>
       <text x="57" y="19" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1F1D1A">Python &amp; SQL</text>

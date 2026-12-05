@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 202" width="100%" role="img" aria-label="A. Programming Languages — Python, C (Basic), SQL">
+  <defs>
+    <style>
+      @keyframes softFloat {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-2px); }
+      }
+      .lc1 { animation: softFloat 5.6s ease-in-out 0s infinite; }
+      .lc2 { animation: softFloat 5.6s ease-in-out 0.9s infinite; }
+      .lc3 { animation: softFloat 5.6s ease-in-out 1.8s infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .lc1, .lc2, .lc3 { animation: none !important; transform: none !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Warm Ivory Editorial Container -->
+  <rect x="1" y="1" width="898" height="200" rx="20" fill="#FAF6F0" stroke="#1F1D1A" stroke-opacity="0.14" stroke-width="1.2"/>
+
+  <!-- Card Header -->
+  <text x="28" y="36" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="17" fill="#7B7267">A.</text>
+  <text x="54" y="36" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#1F1D1A">Programming Languages</text>
+  <rect x="688" y="17" width="184" height="24" rx="12" fill="#DFA02C" fill-opacity="0.18"/>
+  <text x="780" y="33" text-anchor="middle" font-family="SFMono-Regular, Consolas, monospace" font-size="10" letter-spacing="0.8" fill="#6B4B08">CORE LANGUAGES</text>
+
+  <!-- Card 1: Python -->
+  <g class="lc1">
+    <rect x="28" y="56" width="268" height="118" rx="14" fill="#FAF1DC" stroke="#1F1D1A" stroke-opacity="0.12"/>
+    <!-- Minimal Python Vector Mark -->
+    <rect x="46" y="76" width="38" height="38" rx="10" fill="#FFFFFF" stroke="#1F1D1A" stroke-opacity="0.12"/>
+    <path d="M64 83 C58 83, 57 86, 57 89 L64 89 L64 91 L55 91 C52 91, 51 94, 51 97 C51 100, 52 103, 56 103 L58 103 L58 100 C58 97, 60 95, 63 95 L69 95 C71 95, 72 93, 72 90 L72 86 C72 84, 70 83, 64 83 Z" fill="#3776AB"/>
+    <circle cx="61" cy="86" r="1.2" fill="#FFFFFF"/>
+    <path d="M66 107 C72 107, 73 104, 73 101 L66 101 L66 99 L75 99 C78 99, 79 96, 79 93 C79 90, 78 87, 74 87 L72 87 L72 90 C72 93, 70 95, 67 95 L61 95 C59 95, 58 97, 58 100 L58 104 C58 106, 60 107, 66 107 Z" fill="#DFA02C"/>
+    <circle cx="69" cy="104" r="1.2" fill="#FFFFFF"/>
+
+    <text x="98" y="96" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#1F1D1A">Python</text>
+    <text x="98" y="116" font-family="SFMono-Regular, Consolas, monospace" font-size="10.5" fill="#5C554D">Primary AI &amp; Data</text>
+    <line x1="46" y1="134" x2="278" y2="134" stroke="#1F1D1A" stroke-opacity="0.1"/>
+    <text x="46" y="156" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#5C554D">ML pipelines, data analysis &amp; scripting</text>
+  </g>
+
+  <!-- Card 2: C (Basic) -->
+  <g class="lc2">
+    <rect x="316" y="56" width="268" height="118" rx="14" fill="#F2EBE1" stroke="#1F1D1A" stroke-opacity="0.12"/>
+    <!-- Minimal C Vector Mark -->
+    <rect x="334" y="76" width="38" height="38" rx="10" fill="#FFFFFF" stroke="#1F1D1A" stroke-opacity="0.12"/>
+    <polygon points="353,82 364,88.5 364,101.5 353,108 342,101.5 342,88.5" fill="#5C6BC0"/>
+    <text x="353" y="100" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">C</text>
+
+    <text x="386" y="96" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#1F1D1A">C (Basic)</text>
+    <text x="386" y="116" font-family="SFMono-Regular, Consolas, monospace" font-size="10.5" fill="#5C554D">Core Foundations</text>
+    <line x1="334" y1="134" x2="566" y2="134" stroke="#1F1D1A" stroke-opacity="0.1"/>
+    <text x="334" y="156" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#5C554D">Structured logic &amp; fundamentals</text>
+  </g>
+
+  <!-- Card 3: SQL -->
+  <g class="lc3">
+    <rect x="604" y="56" width="268" height="118" rx="14" fill="#EDF1EA" stroke="#1F1D1A" stroke-opacity="0.12"/>
+    <!-- Minimal SQL Database Vector Mark -->
+    <rect x="622" y="76" width="38" height="38" rx="10" fill="#FFFFFF" stroke="#1F1D1A" stroke-opacity="0.12"/>
+    <ellipse cx="641" cy="87" rx="10" ry="3.8" fill="#5D7352"/>
+    <path d="M631 87 L631 102 C631 104.2, 635.5 106, 641 106 C646.5 106, 651 104.2, 651 102 L651 87" fill="none" stroke="#5D7352" stroke-width="2"/>
+    <path d="M631 94.5 C631 96.7, 635.5 98.5, 641 98.5 C646.5 98.5, 651 96.7, 651 94.5" fill="none" stroke="#5D7352" stroke-width="1.8"/>
+
+    <text x="674" y="96" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#1F1D1A">SQL</text>
+    <text x="674" y="116" font-family="SFMono-Regular, Consolas, monospace" font-size="10.5" fill="#5C554D">Relational Queries</text>
+    <line x1="622" y1="134" x2="854" y2="134" stroke="#1F1D1A" stroke-opacity="0.1"/>
+    <text x="622" y="156" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#5C554D">Data extraction, joins &amp; tables</text>
+  </g>
+</svg>
