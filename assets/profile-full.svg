@@ -1,18 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1900" width="100%" role="img" aria-label="Praveenkumar — AI &amp; Data Science Portfolio">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1500" width="100%" role="img" aria-label="Praveenkumar — AI &amp; Data Science Portfolio">
   <defs>
     <clipPath id="pageClip">
-      <rect x="1" y="1" width="898" height="1898" rx="28"/>
+      <rect x="1" y="1" width="898" height="1498" rx="28"/>
     </clipPath>
     <style>
-      @keyframes lmFloat {
-        0%, 100% { transform: translateY(0px) rotate(0deg); }
-        50% { transform: translateY(-4px) rotate(-2deg); }
-      }
-      @keyframes lmWiggle {
-        0%, 100% { transform: rotate(0deg); }
-        25% { transform: rotate(4deg); }
-        75% { transform: rotate(-4deg); }
-      }
       @keyframes settleUp {
         0% { transform: translateY(5px); }
         100% { transform: translateY(0); }
@@ -26,22 +17,19 @@
         50% { transform: translateY(-2.5px); }
       }
 
-      .hero-rise { animation: settleUp 0.7s cubic-bezier(0.22, 0.8, 0.2, 1) both; }
-      .fl-1 { transform-origin: 706px 151px; animation: lmFloat 7s ease-in-out infinite; }
-      .fl-2 { transform-origin: 204px 206px; animation: lmWiggle 6.5s ease-in-out 0.4s infinite; }
-      .fl-3 { transform-origin: 696px 258px; animation: lmFloat 7.5s ease-in-out 0.9s infinite; }
+      .intro-rise { animation: settleUp 0.7s cubic-bezier(0.22, 0.8, 0.2, 1) both; }
 
       .card-1 { animation: cardLift 6s ease-in-out 0s infinite; }
       .card-2 { animation: cardLift 6s ease-in-out 0.8s infinite; }
       .card-3 { animation: cardLift 6s ease-in-out 1.6s infinite; }
 
-      .node-1 { transform-origin: 143px 1504px; animation: dotPulse 3.6s ease-in-out 0s infinite; }
-      .node-2 { transform-origin: 348px 1504px; animation: dotPulse 3.6s ease-in-out 0.9s infinite; }
-      .node-3 { transform-origin: 552px 1504px; animation: dotPulse 3.6s ease-in-out 1.8s infinite; }
-      .node-4 { transform-origin: 757px 1504px; animation: dotPulse 3.6s ease-in-out 2.7s infinite; }
+      .node-1 { transform-origin: 143px 1104px; animation: dotPulse 3.6s ease-in-out 0s infinite; }
+      .node-2 { transform-origin: 348px 1104px; animation: dotPulse 3.6s ease-in-out 0.9s infinite; }
+      .node-3 { transform-origin: 552px 1104px; animation: dotPulse 3.6s ease-in-out 1.8s infinite; }
+      .node-4 { transform-origin: 757px 1104px; animation: dotPulse 3.6s ease-in-out 2.7s infinite; }
 
       @media (prefers-reduced-motion: reduce) {
-        .hero-rise, .fl-1, .fl-2, .fl-3,
+        .intro-rise,
         .card-1, .card-2, .card-3,
         .node-1, .node-2, .node-3, .node-4 {
           animation: none !important;
@@ -53,223 +41,172 @@
 
   <!-- CLIPPED CONTINUOUS FULL-PAGE CANVAS -->
   <g clip-path="url(#pageClip)">
-    <!-- BAND 1: #F5F5F5 HERO SECTION -->
-    <rect x="0" y="0" width="900" height="410" fill="#F5F5F5"/>
+    <!-- =====================================================================
+         BAND 1: #FFFFFF ABOUT + 3 COLOR-BLOCKED PILLAR CARDS
+         ===================================================================== -->
+    <rect x="0" y="0" width="900" height="504" fill="#FFFFFF"/>
 
-    <!-- Floating Pill Navbar (La Magadan Signature) -->
-    <rect x="36" y="22" width="828" height="54" rx="27" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="1"/>
-    <!-- Brand Monogram / Name -->
-    <text x="64" y="55" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="23" fill="#222222" letter-spacing="-0.3">
-      praveenkumar<tspan fill="#FF5F26">.</tspan>
-    </text>
-    <!-- Nav Items -->
-    <text x="330" y="53" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13" fill="#222222">About</text>
-    <text x="398" y="53" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13" fill="#222222">Skills</text>
-    <text x="460" y="53" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13" fill="#222222">Toolkit</text>
-    <text x="532" y="53" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13" fill="#222222">Focus</text>
-    <!-- Dark Pill CTA -->
-    <rect x="706" y="31" width="146" height="36" rx="18" fill="#222222"/>
-    <text x="779" y="53" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#FFFFFF">AI &amp; Data Science</text>
-
-    <!-- Hero Headline (Centered Oversized Editorial Serif + Floating Geometric Accents) -->
-    <g class="hero-rise">
-      <text x="450" y="168" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="50" fill="#222222" letter-spacing="-0.6">
-        Artificial Intelligence
+    <g class="intro-rise">
+      <!-- Asymmetric 2-Column Editorial Intro -->
+      <text x="48" y="76" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="44" fill="#222222" letter-spacing="-0.5">
+        Hello, I’m
       </text>
-      <!-- Floating Coral Pill Accent (clear whitespace right of text) -->
-      <g class="fl-1">
-        <rect x="686" y="138" width="40" height="26" rx="13" fill="#FF5F26"/>
-        <circle cx="706" cy="151" r="4" fill="#FFFFFF"/>
-      </g>
-
-      <text x="468" y="224" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="50" fill="#222222" letter-spacing="-0.6">
-        &amp; Data Science built
+      <text x="48" y="122" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="44" fill="#222222" letter-spacing="-0.5">
+        Praveenkumar
       </text>
-      <!-- Floating Marigold Accent (clear whitespace left of text) -->
-      <g class="fl-2">
-        <circle cx="204" cy="206" r="15" fill="#E9BC3C"/>
-        <circle cx="204" cy="206" r="4.5" fill="#222222"/>
-      </g>
 
-      <text x="430" y="280" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="50" fill="#222222" letter-spacing="-0.6">
-        with <tspan font-style="italic">practical</tspan> craft.
+      <text x="372" y="66" font-family="'Inter', 'Segoe UI', sans-serif" font-size="14" fill="#222222">
+        An enthusiastic undergraduate student pursuing <tspan font-weight="600">Artificial Intelligence</tspan>
       </text>
-      <!-- Floating Sky Blue Diamond Accent (clear whitespace right of text) -->
-      <g class="fl-3">
-        <rect x="681" y="243" width="30" height="30" rx="8" fill="#99D0F7"/>
-        <circle cx="696" cy="258" r="4" fill="#222222"/>
-      </g>
-
-      <!-- Subtle Mono Sub-caption -->
-      <text x="450" y="340" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" letter-spacing="1.4" fill="#555555">
-        PRAVEENKUMAR  ·  PYTHON  ·  MACHINE LEARNING  ·  DEEP LEARNING
+      <text x="372" y="88" font-family="'Inter', 'Segoe UI', sans-serif" font-size="14" fill="#222222">
+        <tspan font-weight="600">and Data Science</tspan>, with a solid foundation in machine learning concepts,
+      </text>
+      <text x="372" y="110" font-family="'Inter', 'Segoe UI', sans-serif" font-size="14" fill="#222222">
+        data analysis, and Python programming. Passionate about building
+      </text>
+      <text x="372" y="132" font-family="'Inter', 'Segoe UI', sans-serif" font-size="14" fill="#222222">
+        practical AI solutions and improving problem-solving skills.
       </text>
     </g>
-
-    <!-- =====================================================================
-         BAND 2: #FFFFFF ABOUT + 3 COLOR-BLOCKED PILLAR CARDS
-         ===================================================================== -->
-    <rect x="0" y="410" width="900" height="494" fill="#FFFFFF"/>
-
-    <!-- Asymmetric 2-Column Editorial Intro -->
-    <text x="48" y="476" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="44" fill="#222222" letter-spacing="-0.5">
-      Hello, I’m
-    </text>
-    <text x="48" y="522" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="44" fill="#222222" letter-spacing="-0.5">
-      Praveenkumar
-    </text>
-
-    <text x="372" y="466" font-family="'Inter', 'Segoe UI', sans-serif" font-size="14" fill="#222222">
-      An enthusiastic undergraduate student pursuing <tspan font-weight="600">Artificial Intelligence</tspan>
-    </text>
-    <text x="372" y="488" font-family="'Inter', 'Segoe UI', sans-serif" font-size="14" fill="#222222">
-      <tspan font-weight="600">and Data Science</tspan>, with a solid foundation in machine learning concepts,
-    </text>
-    <text x="372" y="510" font-family="'Inter', 'Segoe UI', sans-serif" font-size="14" fill="#222222">
-      data analysis, and Python programming. Passionate about building
-    </text>
-    <text x="372" y="532" font-family="'Inter', 'Segoe UI', sans-serif" font-size="14" fill="#222222">
-      practical AI solutions and improving problem-solving skills.
-    </text>
 
     <!-- 3 Bold La Magadan Color-Blocked 28px Radius Cards -->
     <!-- Card 01: Coral Orange #FF5F26 -->
     <g class="card-1">
-      <rect x="48" y="580" width="258" height="274" rx="28" fill="#FF5F26"/>
-      <text x="76" y="618" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12.5" fill="#222222">01</text>
-      <text x="76" y="704" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="30" fill="#222222">Programming</text>
-      <text x="76" y="736" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="30" fill="#222222">Languages</text>
-      <text x="76" y="776" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#222222">Python  ·  C (Basic)  ·  SQL</text>
-      <text x="76" y="802" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" fill="#222222">Core programming, scripting &amp;</text>
-      <text x="76" y="820" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" fill="#222222">relational database querying.</text>
+      <rect x="48" y="180" width="258" height="274" rx="28" fill="#FF5F26"/>
+      <text x="76" y="218" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12.5" fill="#222222">01</text>
+      <text x="76" y="304" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="30" fill="#222222">Programming</text>
+      <text x="76" y="336" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="30" fill="#222222">Languages</text>
+      <text x="76" y="376" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#222222">Python  ·  C (Basic)  ·  SQL</text>
+      <text x="76" y="402" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" fill="#222222">Core programming, scripting &amp;</text>
+      <text x="76" y="420" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" fill="#222222">relational database querying.</text>
     </g>
 
     <!-- Card 02: Marigold Yellow #E9BC3C -->
     <g class="card-2">
-      <rect x="321" y="580" width="258" height="274" rx="28" fill="#E9BC3C"/>
-      <text x="349" y="618" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12.5" fill="#222222">02</text>
-      <text x="349" y="704" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="30" fill="#222222">Machine</text>
-      <text x="349" y="736" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="30" fill="#222222">Learning</text>
-      <text x="349" y="776" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#222222">Regression · Decision Trees</text>
-      <text x="349" y="796" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#222222">Random Forest · K-Means</text>
-      <text x="349" y="822" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" fill="#222222">Supervised &amp; clustering models.</text>
+      <rect x="321" y="180" width="258" height="274" rx="28" fill="#E9BC3C"/>
+      <text x="349" y="218" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12.5" fill="#222222">02</text>
+      <text x="349" y="304" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="30" fill="#222222">Machine</text>
+      <text x="349" y="336" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="30" fill="#222222">Learning</text>
+      <text x="349" y="376" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#222222">Regression · Decision Trees</text>
+      <text x="349" y="396" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#222222">Random Forest · K-Means</text>
+      <text x="349" y="422" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" fill="#222222">Supervised &amp; clustering models.</text>
     </g>
 
     <!-- Card 03: Sky Blue #99D0F7 -->
     <g class="card-3">
-      <rect x="594" y="580" width="258" height="274" rx="28" fill="#99D0F7"/>
-      <text x="622" y="618" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12.5" fill="#222222">03</text>
-      <text x="622" y="704" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="30" fill="#222222">Deep</text>
-      <text x="622" y="736" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="30" fill="#222222">Learning</text>
-      <text x="622" y="776" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#222222">Neural Networks · CNN · RNN</text>
-      <text x="622" y="796" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#222222">Transformers</text>
-      <text x="622" y="822" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" fill="#222222">Multi-layer &amp; attention models.</text>
+      <rect x="594" y="180" width="258" height="274" rx="28" fill="#99D0F7"/>
+      <text x="622" y="218" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12.5" fill="#222222">03</text>
+      <text x="622" y="304" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="30" fill="#222222">Deep</text>
+      <text x="622" y="336" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="30" fill="#222222">Learning</text>
+      <text x="622" y="376" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#222222">Neural Networks · CNN · RNN</text>
+      <text x="622" y="396" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#222222">Transformers</text>
+      <text x="622" y="422" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" fill="#222222">Multi-layer &amp; attention models.</text>
     </g>
 
     <!-- =====================================================================
-         BAND 3: #F5F5F5 TECHNICAL SKILLS & LIBRARIES (#222 HAIRLINE ROWS)
+         BAND 2: #F5F5F5 TECHNICAL SKILLS & LIBRARIES (#222 HAIRLINE ROWS)
          ===================================================================== -->
-    <rect x="0" y="904" width="900" height="476" fill="#F5F5F5"/>
+    <rect x="0" y="504" width="900" height="476" fill="#F5F5F5"/>
 
     <!-- Left Editorial Column -->
-    <text x="48" y="982" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="44" fill="#222222" letter-spacing="-0.5">
+    <text x="48" y="582" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="44" fill="#222222" letter-spacing="-0.5">
       Libraries
     </text>
-    <text x="48" y="1028" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="44" fill="#222222" letter-spacing="-0.5">
+    <text x="48" y="628" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="44" fill="#222222" letter-spacing="-0.5">
       &amp; Tools
     </text>
-    <text x="48" y="1066" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" fill="#555555">
+    <text x="48" y="666" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" fill="#555555">
       Data science libraries, deep learning
     </text>
-    <text x="48" y="1086" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" fill="#555555">
+    <text x="48" y="686" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" fill="#555555">
       frameworks &amp; developer workflow.
     </text>
     <!-- 3 Studio Color Swatch Dots -->
-    <circle cx="56" cy="1122" r="7" fill="#FF5F26"/>
-    <circle cx="78" cy="1122" r="7" fill="#E9BC3C"/>
-    <circle cx="100" cy="1122" r="7" fill="#99D0F7"/>
+    <circle cx="56" cy="722" r="7" fill="#FF5F26"/>
+    <circle cx="78" cy="722" r="7" fill="#E9BC3C"/>
+    <circle cx="100" cy="722" r="7" fill="#99D0F7"/>
 
     <!-- Right Editorial Column: La Magadan 1px solid #222 Rows -->
-    <line x1="340" y1="946" x2="852" y2="946" stroke="#222222" stroke-width="1"/>
-    <text x="340" y="990" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="28" fill="#222222">Data Analysis</text>
-    <text x="576" y="988" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" fill="#444444">Pandas · NumPy · Matplotlib</text>
+    <line x1="340" y1="546" x2="852" y2="546" stroke="#222222" stroke-width="1"/>
+    <text x="340" y="590" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="28" fill="#222222">Data Analysis</text>
+    <text x="576" y="588" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" fill="#444444">Pandas · NumPy · Matplotlib</text>
 
-    <line x1="340" y1="1024" x2="852" y2="1024" stroke="#222222" stroke-width="1"/>
-    <text x="340" y="1068" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="28" fill="#222222">Deep Learning</text>
-    <text x="576" y="1066" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" fill="#444444">TensorFlow · PyTorch</text>
+    <line x1="340" y1="624" x2="852" y2="624" stroke="#222222" stroke-width="1"/>
+    <text x="340" y="668" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="28" fill="#222222">Deep Learning</text>
+    <text x="576" y="666" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" fill="#444444">TensorFlow · PyTorch</text>
 
-    <line x1="340" y1="1102" x2="852" y2="1102" stroke="#222222" stroke-width="1"/>
-    <text x="340" y="1146" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="28" fill="#222222">Environments</text>
-    <text x="576" y="1144" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" fill="#444444">VS Code · Jupyter Notebook</text>
+    <line x1="340" y1="702" x2="852" y2="702" stroke="#222222" stroke-width="1"/>
+    <text x="340" y="746" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="28" fill="#222222">Environments</text>
+    <text x="576" y="744" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" fill="#444444">VS Code · Jupyter Notebook</text>
 
-    <line x1="340" y1="1180" x2="852" y2="1180" stroke="#222222" stroke-width="1"/>
-    <text x="340" y="1224" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="28" fill="#222222">Version Control</text>
-    <text x="576" y="1222" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" fill="#444444">Git · GitHub</text>
+    <line x1="340" y1="780" x2="852" y2="780" stroke="#222222" stroke-width="1"/>
+    <text x="340" y="824" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="28" fill="#222222">Version Control</text>
+    <text x="576" y="822" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" fill="#444444">Git · GitHub</text>
 
-    <line x1="340" y1="1258" x2="852" y2="1258" stroke="#222222" stroke-width="1"/>
-    <text x="340" y="1302" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="28" fill="#222222">ML Modeling</text>
-    <text x="576" y="1300" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" fill="#444444">Regression · Trees · Forest · K-Means</text>
-    <line x1="340" y1="1334" x2="852" y2="1334" stroke="#222222" stroke-width="1"/>
+    <line x1="340" y1="858" x2="852" y2="858" stroke="#222222" stroke-width="1"/>
+    <text x="340" y="902" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="28" fill="#222222">ML Modeling</text>
+    <text x="576" y="900" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" fill="#444444">Regression · Trees · Forest · K-Means</text>
+    <line x1="340" y1="934" x2="852" y2="934" stroke="#222222" stroke-width="1"/>
 
     <!-- =====================================================================
-         BAND 4: #FFFFFF CURRENT LEARNING FOCUS (4-NODE HORIZONTAL TIMELINE)
+         BAND 3: #FFFFFF CURRENT LEARNING FOCUS (4-NODE HORIZONTAL TIMELINE)
          ===================================================================== -->
-    <rect x="0" y="1380" width="900" height="320" fill="#FFFFFF"/>
+    <rect x="0" y="980" width="900" height="320" fill="#FFFFFF"/>
 
-    <text x="450" y="1446" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="44" fill="#222222" letter-spacing="-0.5">
+    <text x="450" y="1046" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="44" fill="#222222" letter-spacing="-0.5">
       Current Learning Focus
     </text>
 
     <!-- Full-Width Horizontal Timeline Rule -->
-    <line x1="48" y1="1504" x2="852" y2="1504" stroke="#222222" stroke-width="1"/>
+    <line x1="48" y1="1104" x2="852" y2="1104" stroke="#222222" stroke-width="1"/>
 
     <!-- Node 01: Coral Orange #FF5F26 -->
-    <circle class="node-1" cx="143" cy="1504" r="8.5" fill="#FF5F26"/>
-    <text x="143" y="1538" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#555555">01</text>
-    <text x="143" y="1570" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">Machine Learning</text>
-    <text x="143" y="1596" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">Algorithms</text>
-    <text x="143" y="1626" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" fill="#444444">Models &amp; evaluation</text>
+    <circle class="node-1" cx="143" cy="1104" r="8.5" fill="#FF5F26"/>
+    <text x="143" y="1138" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#555555">01</text>
+    <text x="143" y="1170" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">Machine Learning</text>
+    <text x="143" y="1196" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">Algorithms</text>
+    <text x="143" y="1226" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" fill="#444444">Models &amp; evaluation</text>
 
     <!-- Node 02: Marigold Yellow #E9BC3C -->
-    <circle class="node-2" cx="348" cy="1504" r="8.5" fill="#E9BC3C"/>
-    <text x="348" y="1538" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#555555">02</text>
-    <text x="348" y="1570" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">Deep Learning</text>
-    <text x="348" y="1596" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">Fundamentals</text>
-    <text x="348" y="1626" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" fill="#444444">CNN, RNN &amp; Transformers</text>
+    <circle class="node-2" cx="348" cy="1104" r="8.5" fill="#E9BC3C"/>
+    <text x="348" y="1138" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#555555">02</text>
+    <text x="348" y="1170" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">Deep Learning</text>
+    <text x="348" y="1196" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">Fundamentals</text>
+    <text x="348" y="1226" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" fill="#444444">CNN, RNN &amp; Transformers</text>
 
     <!-- Node 03: Sky Blue #99D0F7 -->
-    <circle class="node-3" cx="552" cy="1504" r="8.5" fill="#99D0F7"/>
-    <text x="552" y="1538" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#555555">03</text>
-    <text x="552" y="1570" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">Real-world AI</text>
-    <text x="552" y="1596" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">Problem Solving</text>
-    <text x="552" y="1626" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" fill="#444444">Practical data workflows</text>
+    <circle class="node-3" cx="552" cy="1104" r="8.5" fill="#99D0F7"/>
+    <text x="552" y="1138" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#555555">03</text>
+    <text x="552" y="1170" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">Real-world AI</text>
+    <text x="552" y="1196" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">Problem Solving</text>
+    <text x="552" y="1226" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" fill="#444444">Practical data workflows</text>
 
     <!-- Node 04: Charcoal #222222 -->
-    <circle class="node-4" cx="757" cy="1504" r="8.5" fill="#222222"/>
-    <text x="757" y="1538" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#555555">04</text>
-    <text x="757" y="1570" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">Industry-oriented</text>
-    <text x="757" y="1596" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">AI Projects</text>
-    <text x="757" y="1626" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" fill="#444444">Reproducible builds</text>
+    <circle class="node-4" cx="757" cy="1104" r="8.5" fill="#222222"/>
+    <text x="757" y="1138" text-anchor="middle" font-family="'Geist Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#555555">04</text>
+    <text x="757" y="1170" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">Industry-oriented</text>
+    <text x="757" y="1196" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="22" fill="#222222">AI Projects</text>
+    <text x="757" y="1226" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" fill="#444444">Reproducible builds</text>
 
     <!-- =====================================================================
-         BAND 5: #FDE6E1 DAY-MODE BLUSH CLOSING BAND
+         BAND 4: #FDE6E1 DAY-MODE BLUSH CLOSING BAND
          ===================================================================== -->
-    <rect x="0" y="1700" width="900" height="200" fill="#FDE6E1"/>
-    <text x="450" y="1764" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="38" fill="#222222" letter-spacing="-0.4">
+    <rect x="0" y="1300" width="900" height="200" fill="#FDE6E1"/>
+    <text x="450" y="1364" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="38" fill="#222222" letter-spacing="-0.4">
       Every model starts with curiosity &amp; clear thinking
     </text>
-    <text x="450" y="1798" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" fill="#444444">
+    <text x="450" y="1398" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" fill="#444444">
       Praveenkumar  ·  Artificial Intelligence &amp; Data Science
     </text>
 
     <!-- Two La Magadan Pill Badges -->
-    <rect x="266" y="1822" width="176" height="38" rx="19" fill="#222222"/>
-    <text x="354" y="1845" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#FFFFFF">Python · ML · DL</text>
+    <rect x="266" y="1422" width="176" height="38" rx="19" fill="#222222"/>
+    <text x="354" y="1445" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#FFFFFF">Python · ML · DL</text>
 
-    <rect x="456" y="1822" width="176" height="38" rx="19" fill="none" stroke="#222222" stroke-width="1.2"/>
-    <text x="544" y="1845" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">Always Learning</text>
+    <rect x="456" y="1422" width="176" height="38" rx="19" fill="none" stroke="#222222" stroke-width="1.2"/>
+    <text x="544" y="1445" text-anchor="middle" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">Always Learning</text>
   </g>
 
   <!-- Subtle Outer Canvas Border -->
-  <rect x="1" y="1" width="898" height="1898" rx="28" fill="none" stroke="#E0E0E0" stroke-width="1.2"/>
+  <rect x="1" y="1" width="898" height="1498" rx="28" fill="none" stroke="#E0E0E0" stroke-width="1.2"/>
 </svg>
