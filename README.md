@@ -1,53 +1,7 @@
 <div align="center">
 
-<!-- HERO EDITORIAL BANNER -->
-<img src="./assets/hero-banner.svg" alt="I'm Praveenkumar — Undergraduate pursuing Artificial Intelligence and Data Science, grounded in machine learning concepts, data analysis, and Python programming." width="100%" />
-
-<br/><br/>
-
-<img src="./assets/divider-editorial.svg" alt="" width="100%" />
-
-<br/>
-
-<!-- 01 / TECHNICAL SKILLS -->
-<img src="./assets/section-skills.svg" alt="01 / Technical Skills — Core disciplines and analytical foundations" width="100%" />
-
-<br/><br/>
-
-<!-- A. PROGRAMMING LANGUAGES -->
-<img src="./assets/languages-card.svg" alt="A. Programming Languages — Python, C (Basic), SQL" width="100%" />
-
-<br/><br/>
-
-<!-- B. MACHINE LEARNING & C. DEEP LEARNING -->
-<img src="./assets/ml-dl-cards.svg" alt="B. Machine Learning (Regression, Decision Trees, Random Forest, K-Means Clustering) and C. Deep Learning (Neural Networks, CNN, RNN, Transformers)" width="100%" />
-
-<br/><br/>
-
-<img src="./assets/divider-editorial.svg" alt="" width="100%" />
-
-<br/>
-
-<!-- 02 / LIBRARIES & TOOLS -->
-<img src="./assets/section-toolkit.svg" alt="02 / Libraries & Tools — Everyday studio toolkit for data and models" width="100%" />
-
-<br/><br/>
-
-<img src="./assets/toolkit-cards.svg" alt="A. Data Science & Deep Learning (Pandas, NumPy, Matplotlib, TensorFlow, PyTorch) and B. Environment & Version Control (VS Code, Jupyter Notebook, Git, GitHub)" width="100%" />
-
-<br/><br/>
-
-<img src="./assets/divider-editorial.svg" alt="" width="100%" />
-
-<br/>
-
-<!-- 03 / CURRENT LEARNING FOCUS -->
-<img src="./assets/focus-cards.svg" alt="03 / Current Learning Focus — Machine Learning Algorithms, Deep Learning Fundamentals, Real-world AI Problem Solving, Industry-oriented AI Projects" width="100%" />
-
-<br/><br/>
-
-<!-- CLOSING EDITORIAL FOOTER -->
-<img src="./assets/footer-banner.svg" alt="Always eager to explore new AI challenges and grow through practice." width="100%" />
+<!-- SINGLE SEAMLESS DAY-MODE EDITORIAL PORTFOLIO -->
+<img src="./assets/profile-full.svg" alt="I'm Praveenkumar — AI & Data Science Undergraduate Portfolio" width="100%" />
 
 <br/><br/>
 
