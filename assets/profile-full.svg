@@ -107,6 +107,7 @@
       <path d="M87.5 390.5 L87.5 400 C87.5 401.4, 90.4 402.5, 94 402.5 C97.6 402.5, 100.5 401.4, 100.5 400 L100.5 390.5" fill="none" stroke="#2F6F8F" stroke-width="1.4"/>
       <path d="M87.5 395.5 C87.5 396.9, 90.4 398, 94 398 C97.6 398, 100.5 396.9, 100.5 395.5" fill="none" stroke="#2F6F8F" stroke-width="1.3"/>
       <text x="108" y="400" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#222222">SQL</text>
+      <text x="76" y="434" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" fill="#222222">Core scripting &amp; relational data.</text>
     </g>
 
     <!-- Card 02: Marigold Yellow #E9BC3C -->
@@ -156,91 +157,92 @@
 
     <!-- Right Editorial Column: La Magadan 1px solid #222 Rows + Crisp Tool Icon Pills -->
     <!-- ROW 1: Data Analysis (Pandas, NumPy, Matplotlib) -->
-    <line x1="330" y1="546" x2="852" y2="546" stroke="#222222" stroke-width="1"/>
-    <text x="330" y="596" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="27" fill="#222222">Data Analysis</text>
+    <line x1="312" y1="546" x2="852" y2="546" stroke="#222222" stroke-width="1"/>
+    <text x="312" y="595" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#222222">Data Analysis</text>
     <g class="p-drift-1">
       <!-- Pandas Pill -->
-      <rect x="498" y="568" width="106" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
-      <rect x="514" y="579" width="4" height="15" rx="1.5" fill="#150458"/>
-      <rect x="520" y="583" width="4" height="11" rx="1.5" fill="#E70488"/>
-      <rect x="526" y="577" width="4" height="17" rx="1.5" fill="#FFCA00"/>
-      <text x="538" y="591" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">Pandas</text>
+      <rect x="488" y="568" width="108" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
+      <rect x="504" y="579" width="4" height="15" rx="1.5" fill="#150458"/>
+      <rect x="510" y="583" width="4" height="11" rx="1.5" fill="#E70488"/>
+      <rect x="516" y="577" width="4" height="17" rx="1.5" fill="#FFCA00"/>
+      <text x="528" y="591" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">Pandas</text>
 
       <!-- NumPy Pill -->
-      <rect x="614" y="568" width="106" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
-      <polygon points="635,578 643,582 635,586 627,582" fill="#4DABCF"/>
-      <polygon points="627,583.5 634.5,587.5 634.5,595.5 627,591.5" fill="#4D77CF"/>
-      <polygon points="643,583.5 635.5,587.5 635.5,595.5 643,591.5" fill="#3259A8"/>
-      <text x="651" y="591" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">NumPy</text>
+      <rect x="606" y="568" width="108" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
+      <polygon points="627,578 635,582 627,586 619,582" fill="#4DABCF"/>
+      <polygon points="619,583.5 626.5,587.5 626.5,595.5 619,591.5" fill="#4D77CF"/>
+      <polygon points="635,583.5 627.5,587.5 627.5,595.5 635,591.5" fill="#3259A8"/>
+      <text x="643" y="591" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">NumPy</text>
 
       <!-- Matplotlib Pill -->
-      <rect x="730" y="568" width="122" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
-      <circle cx="751" cy="587" r="8.5" fill="#FAF1DC" stroke="#11557C" stroke-width="1.4"/>
-      <path d="M751 587 L751 578.5 A8.5 8.5 0 0 1 759 590 Z" fill="#FF5F26"/>
-      <path d="M751 587 L759 590 A8.5 8.5 0 0 1 745 593.5 Z" fill="#5D7352"/>
-      <text x="766" y="591" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">Matplotlib</text>
+      <rect x="724" y="568" width="128" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
+      <circle cx="745" cy="587" r="8.5" fill="#FAF1DC" stroke="#11557C" stroke-width="1.4"/>
+      <path d="M745 587 L745 578.5 A8.5 8.5 0 0 1 753 590 Z" fill="#FF5F26"/>
+      <path d="M745 587 L753 590 A8.5 8.5 0 0 1 739 593.5 Z" fill="#5D7352"/>
+      <text x="760" y="591" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">Matplotlib</text>
     </g>
 
     <!-- ROW 2: Deep Learning (TensorFlow, PyTorch) -->
-    <line x1="330" y1="632" x2="852" y2="632" stroke="#222222" stroke-width="1"/>
-    <text x="330" y="682" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="27" fill="#222222">Deep Learning</text>
+    <line x1="312" y1="632" x2="852" y2="632" stroke="#222222" stroke-width="1"/>
+    <text x="312" y="681" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#222222">Deep Learning</text>
     <g class="p-drift-2">
       <!-- TensorFlow Pill -->
-      <rect x="498" y="654" width="136" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
-      <path d="M521 664 L529 668.5 L529 673 L524 670 L524 681 L521 682.5 Z" fill="#FF6F00"/>
-      <path d="M519.5 664 L511.5 668.5 L511.5 673 L516.5 670 L516.5 681 L519.5 682.5 Z" fill="#FFA800"/>
-      <text x="537" y="677" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">TensorFlow</text>
+      <rect x="488" y="654" width="136" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
+      <path d="M511 664 L519 668.5 L519 673 L514 670 L514 681 L511 682.5 Z" fill="#FF6F00"/>
+      <path d="M509.5 664 L501.5 668.5 L501.5 673 L506.5 670 L506.5 681 L509.5 682.5 Z" fill="#FFA800"/>
+      <text x="527" y="677" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">TensorFlow</text>
 
       <!-- PyTorch Pill -->
-      <rect x="646" y="654" width="118" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
-      <path d="M668 665 C663.5 669, 661.5 673, 663 677.5 C664.5 681.5, 669 683, 672.5 680.5 C675.5 678.5, 675.5 673, 672 670" fill="none" stroke="#EE4C2C" stroke-width="2.1" stroke-linecap="round"/>
-      <circle cx="670.5" cy="665.5" r="1.7" fill="#EE4C2C"/>
-      <text x="683" y="677" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">PyTorch</text>
+      <rect x="636" y="654" width="118" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
+      <path d="M658 665 C653.5 669, 651.5 673, 653 677.5 C654.5 681.5, 659 683, 662.5 680.5 C665.5 678.5, 665.5 673, 662 670" fill="none" stroke="#EE4C2C" stroke-width="2.1" stroke-linecap="round"/>
+      <circle cx="660.5" cy="665.5" r="1.7" fill="#EE4C2C"/>
+      <text x="673" y="677" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">PyTorch</text>
     </g>
 
     <!-- ROW 3: Environments (VS Code, Jupyter Notebook) -->
-    <line x1="330" y1="718" x2="852" y2="718" stroke="#222222" stroke-width="1"/>
-    <text x="330" y="768" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="27" fill="#222222">Environments</text>
+    <line x1="312" y1="718" x2="852" y2="718" stroke="#222222" stroke-width="1"/>
+    <text x="312" y="767" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#222222">Environments</text>
     <g class="p-drift-3">
       <!-- VS Code Pill -->
-      <rect x="498" y="740" width="116" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
-      <path d="M520 750 L526 752.8 L526 765.2 L520 768 L513 761 L520 756.5 Z" fill="#007ACC"/>
-      <path d="M513 754.5 L520 761 L513 763.5 Z" fill="#1F9CF0"/>
-      <text x="534" y="763" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">VS Code</text>
+      <rect x="488" y="740" width="116" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
+      <path d="M510 750 L516 752.8 L516 765.2 L510 768 L503 761 L510 756.5 Z" fill="#007ACC"/>
+      <path d="M503 754.5 L510 761 L503 763.5 Z" fill="#1F9CF0"/>
+      <text x="524" y="763" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">VS Code</text>
 
       <!-- Jupyter Notebook Pill -->
-      <rect x="626" y="740" width="176" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
-      <ellipse cx="649" cy="759" rx="8.5" ry="4.2" fill="none" stroke="#F37626" stroke-width="1.8"/>
-      <circle cx="657" cy="752.5" r="1.8" fill="#767677"/>
-      <circle cx="641" cy="765.5" r="1.6" fill="#767677"/>
-      <text x="665" y="763" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">Jupyter Notebook</text>
+      <rect x="616" y="740" width="176" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
+      <ellipse cx="639" cy="759" rx="8.5" ry="4.2" fill="none" stroke="#F37626" stroke-width="1.8"/>
+      <circle cx="647" cy="752.5" r="1.8" fill="#767677"/>
+      <circle cx="631" cy="765.5" r="1.6" fill="#767677"/>
+      <text x="655" y="763" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">Jupyter Notebook</text>
     </g>
 
     <!-- ROW 4: Version Control (Git, GitHub) -->
-    <line x1="330" y1="804" x2="852" y2="804" stroke="#222222" stroke-width="1"/>
-    <text x="330" y="854" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="27" fill="#222222">Version Control</text>
+    <line x1="312" y1="804" x2="852" y2="804" stroke="#222222" stroke-width="1"/>
+    <text x="312" y="853" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#222222">Version Control</text>
     <g class="p-drift-4">
       <!-- Git Pill -->
-      <rect x="498" y="826" width="90" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
-      <line x1="517" y1="838" x2="517" y2="852" stroke="#F05032" stroke-width="1.8"/>
-      <path d="M517 842.5 L524 847 L524 852" fill="none" stroke="#F05032" stroke-width="1.8"/>
-      <circle cx="517" cy="838" r="2.2" fill="#F05032"/>
-      <circle cx="517" cy="852" r="2.2" fill="#F05032"/>
-      <circle cx="524" cy="852" r="2.2" fill="#F05032"/>
-      <text x="534" y="849" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">Git</text>
+      <rect x="488" y="826" width="90" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
+      <line x1="507" y1="838" x2="507" y2="852" stroke="#F05032" stroke-width="1.8"/>
+      <path d="M507 842.5 L514 847 L514 852" fill="none" stroke="#F05032" stroke-width="1.8"/>
+      <circle cx="507" cy="838" r="2.2" fill="#F05032"/>
+      <circle cx="507" cy="852" r="2.2" fill="#F05032"/>
+      <circle cx="514" cy="852" r="2.2" fill="#F05032"/>
+      <text x="524" y="849" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">Git</text>
 
       <!-- GitHub Pill -->
-      <rect x="600" y="826" width="114" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
-      <circle cx="621" cy="845" r="8.5" fill="#222222"/>
-      <path d="M618 849.5 L618 846.8 C615.5 846.8, 615.5 842.5, 618 841.8 C618 840.2, 618.8 840.2, 619.6 841 C620.4 840.6, 622 840.6, 622.8 841 C623.6 840.2, 624.4 840.2, 624.4 841.8 C626.8 842.5, 626.8 846.8, 624.4 846.8 L624.4 849.5" fill="#FFFFFF"/>
-      <text x="637" y="849" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">GitHub</text>
+      <rect x="590" y="826" width="114" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
+      <circle cx="611" cy="845" r="8.5" fill="#222222"/>
+      <path d="M608 849.5 L608 846.8 C605.5 846.8, 605.5 842.5, 608 841.8 C608 840.2, 608.8 840.2, 609.6 841 C610.4 840.6, 612 840.6, 612.8 841 C613.6 840.2, 614.4 840.2, 614.4 841.8 C616.8 842.5, 616.8 846.8, 614.4 846.8 L614.4 849.5" fill="#FFFFFF"/>
+      <text x="627" y="849" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#222222">GitHub</text>
     </g>
 
     <!-- ROW 5: ML Algorithms Summary -->
-    <line x1="330" y1="890" x2="852" y2="890" stroke="#222222" stroke-width="1"/>
-    <text x="330" y="940" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="27" fill="#222222">ML Modeling</text>
-    <text x="498" y="938" font-family="'Inter', 'Segoe UI', sans-serif" font-size="13.5" font-weight="500" fill="#444444">Regression · Decision Trees · Random Forest · K-Means</text>
-    <line x1="330" y1="974" x2="852" y2="974" stroke="#222222" stroke-width="1"/>
+    <line x1="312" y1="890" x2="852" y2="890" stroke="#222222" stroke-width="1"/>
+    <text x="312" y="939" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#222222">ML Modeling</text>
+    <text x="488" y="929" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.8" font-weight="500" fill="#444444">Regression · Decision Trees</text>
+    <text x="488" y="949" font-family="'Inter', 'Segoe UI', sans-serif" font-size="12.8" font-weight="500" fill="#444444">Random Forest · K-Means Clustering</text>
+    <line x1="312" y1="974" x2="852" y2="974" stroke="#222222" stroke-width="1"/>
 
     <!-- =====================================================================
          BAND 3: #FFFFFF CURRENT LEARNING FOCUS (4-NODE HORIZONTAL TIMELINE)
