@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1916" width="100%" role="img" aria-label="Praveenkumar — AI &amp; Data Science Portfolio">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1932" width="100%" role="img" aria-label="Praveenkumar — AI &amp; Data Science Portfolio">
   <defs>
     <clipPath id="pageClip">
-      <rect x="1" y="1" width="898" height="1914" rx="28"/>
+      <rect x="1" y="1" width="898" height="1930" rx="28"/>
     </clipPath>
     <style>
       @font-face {
@@ -61,14 +61,14 @@
     <!-- =====================================================================
          BAND 1: #FFFFFF STACKED INTRO + BENTO SKILLS CARDS
          ===================================================================== -->
-    <rect x="0" y="0" width="900" height="884" fill="#FFFFFF"/>
+    <rect x="0" y="0" width="900" height="900" fill="#FFFFFF"/>
 
     <!-- PopArt Background Monogram: Giant Gold 'P' behind Intro Heading -->
     <text aria-hidden="true" x="34" y="138" font-family="'Pop Heavy Display', 'Montserrat ExtraBold', 'Plus Jakarta Sans', 'Segoe UI Black', 'Inter', Arial, sans-serif" font-size="146" font-weight="900" fill="#F9D54A">
       P
     </text>
 
-    <!-- Stacked Editorial Intro: Heading on Top, Bio Content Directly Below -->
+    <!-- Stacked Editorial Intro: Heading on Top, Larger 18px Bio Directly Below -->
     <text class="tx tx-1" x="48" y="76" font-family="'Pop Heavy Display', 'Montserrat ExtraBold', 'Plus Jakarta Sans', 'Segoe UI Black', 'Inter', Arial, sans-serif" font-size="40" font-weight="900" fill="#222222" letter-spacing="-0.6">
       Hello, I’m
     </text>
@@ -76,18 +76,18 @@
       Praveenkumar
     </text>
 
-    <text class="tx tx-1" x="48" y="168" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#222222">
-      An enthusiastic undergraduate student pursuing <tspan font-weight="600">Artificial Intelligence and Data Science</tspan>, with a solid
+    <text class="tx tx-1" x="48" y="172" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#222222">
+      An enthusiastic undergraduate student pursuing <tspan font-weight="600">Artificial Intelligence and Data Science</tspan>,
     </text>
-    <text class="tx tx-1" x="48" y="191" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#222222">
-      foundation in machine learning concepts, data analysis, and Python programming. Passionate about
+    <text class="tx tx-1" x="48" y="200" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#222222">
+      with a solid foundation in machine learning concepts, data analysis, and Python programming.
     </text>
-    <text class="tx tx-1" x="48" y="214" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#222222">
-      building practical AI solutions and improving problem-solving skills.
+    <text class="tx tx-1" x="48" y="228" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#222222">
+      Passionate about building practical AI solutions and improving problem-solving skills.
     </text>
 
-    <!-- Lower Sections Shifted Down +80px Below Stacked Intro -->
-    <g transform="translate(0, 80)">
+    <!-- Lower Sections Shifted Down +96px Below Stacked Intro -->
+    <g transform="translate(0, 96)">
       <!-- Skills Heading + PopArt Background Monogram 'S' -->
       <line x1="48" y1="168" x2="852" y2="168" stroke="#EAEAEA" stroke-width="1"/>
       <text aria-hidden="true" x="36" y="254" font-family="'Pop Heavy Display', 'Montserrat ExtraBold', 'Plus Jakarta Sans', 'Segoe UI Black', 'Inter', Arial, sans-serif" font-size="112" font-weight="900" fill="#FCE0D7">
@@ -96,85 +96,85 @@
       <text class="tx tx-2" x="48" y="220" font-family="'Pop Heavy Display', 'Montserrat ExtraBold', 'Plus Jakarta Sans', 'Segoe UI Black', 'Inter', Arial, sans-serif" font-size="46" font-weight="900" fill="#222222" letter-spacing="-0.8">
         Skills
       </text>
-      <text class="tx tx-2" x="48" y="248" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#555555">
+      <text class="tx tx-2" x="48" y="250" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#444444">
         Programming languages, deep learning &amp; end-to-end machine learning craft.
       </text>
-      <circle cx="56" cy="274" r="7" fill="#FF5F26"/>
-      <circle cx="78" cy="274" r="7" fill="#99D0F7"/>
-      <circle cx="100" cy="274" r="7" fill="#E9BC3C"/>
+      <circle cx="56" cy="276" r="7" fill="#FF5F26"/>
+      <circle cx="78" cy="276" r="7" fill="#99D0F7"/>
+      <circle cx="100" cy="276" r="7" fill="#E9BC3C"/>
 
       <!-- BENTO ROW 1: Programming Languages (01) & Deep Learning (02) -->
       <!-- Card 01: Programming Languages -->
       <g>
         <rect x="48" y="302" width="392" height="160" rx="22" fill="#FFFDFB" stroke="#EED6CE" stroke-width="1.2"/>
         <rect x="68" y="322" width="34" height="4" rx="2" fill="#FF5F26"/>
-        <text class="tx tx-3" x="112" y="328" font-family="'Cascadia Editorial', 'Cascadia Mono', ui-monospace, Consolas, monospace" font-size="11" fill="#666666">01</text>
+        <text class="tx tx-3" x="112" y="328" font-family="'Cascadia Editorial', 'Cascadia Mono', ui-monospace, Consolas, monospace" font-size="11.5" fill="#666666">01</text>
         <circle cx="414" cy="324" r="4" fill="#FF5F26"/>
         <text class="tx tx-3" x="68" y="355" font-family="'Pop Heavy Display', 'Montserrat ExtraBold', 'Plus Jakarta Sans', 'Segoe UI Black', 'Inter', Arial, sans-serif" font-size="22" font-weight="900" fill="#222222" letter-spacing="-0.3">Programming Languages</text>
 
         <!-- 3 Mini Bento Tile Cards (110x74) -->
         <rect x="68" y="370" width="110" height="74" rx="14" fill="#FDE6E1" stroke="#F3CCC3"/>
-        <path d="M123 382 C118.5 382, 117.5 384, 117.5 386 L123 386 L123 387.8 L116.2 387.8 C114 387.8, 113 389.5, 113 392.2 C113 395, 114 397, 117.5 397 L119.2 397 L119.2 394.2 C119.2 392, 121 390.5, 123 390.5 L127.5 390.5 C129.2 390.5, 130.2 389.2, 130.2 387.2 L130.2 384.5 C130.2 382.8, 128.5 382, 123 382 Z" fill="#3776AB"/>
-        <circle cx="120.8" cy="384.2" r="1" fill="#FFFFFF"/>
-        <path d="M124.5 399.8 C129 399.8, 130 397.8, 130 395.8 L124.5 395.8 L124.5 394 L131.3 394 C133.5 394, 134.5 392.2, 134.5 389.5 C134.5 386.8, 133.5 384.8, 130 384.8 L128.3 384.8 L128.3 387.5 C128.3 389.8, 126.5 391.2, 124.5 391.2 L120 391.2 C118.3 391.2, 117.3 392.5, 117.3 394.5 L117.3 397.2 C117.3 399, 119 399.8, 124.5 399.8 Z" fill="#E9BC3C"/>
-        <circle cx="126.8" cy="397.5" r="1" fill="#FFFFFF"/>
-        <text class="tx tx-3" x="123" y="420" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#222222">Python</text>
-        <text class="tx tx-3" x="123" y="434" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#555555">AI &amp; Scripting</text>
+        <path d="M123 381 C118.5 381, 117.5 383, 117.5 385 L123 385 L123 386.8 L116.2 386.8 C114 386.8, 113 388.5, 113 391.2 C113 394, 114 396, 117.5 396 L119.2 396 L119.2 393.2 C119.2 391, 121 389.5, 123 389.5 L127.5 389.5 C129.2 389.5, 130.2 388.2, 130.2 386.2 L130.2 383.5 C130.2 381.8, 128.5 381, 123 381 Z" fill="#3776AB"/>
+        <circle cx="120.8" cy="383.2" r="1" fill="#FFFFFF"/>
+        <path d="M124.5 398.8 C129 398.8, 130 396.8, 130 394.8 L124.5 394.8 L124.5 393 L131.3 393 C133.5 393, 134.5 391.2, 134.5 388.5 C134.5 385.8, 133.5 383.8, 130 383.8 L128.3 383.8 L128.3 386.5 C128.3 388.8, 126.5 390.2, 124.5 390.2 L120 390.2 C118.3 390.2, 117.3 391.5, 117.3 393.5 L117.3 396.2 C117.3 398, 119 398.8, 124.5 398.8 Z" fill="#E9BC3C"/>
+        <circle cx="126.8" cy="396.5" r="1" fill="#FFFFFF"/>
+        <text class="tx tx-3" x="123" y="419" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#222222">Python</text>
+        <text class="tx tx-3" x="123" y="434" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#555555">AI &amp; Scripting</text>
 
         <rect x="189" y="370" width="110" height="74" rx="14" fill="#FDE6E1" stroke="#F3CCC3"/>
-        <polygon points="244,381 253,386 253,396 244,401 235,396 235,386" fill="#5C6BC0"/>
-        <text class="tx tx-3" x="244" y="395" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">C</text>
-        <text class="tx tx-3" x="244" y="420" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#222222">C (Basic)</text>
-        <text class="tx tx-3" x="244" y="434" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#555555">Core Logic</text>
+        <polygon points="244,380 253,385 253,395 244,400 235,395 235,385" fill="#5C6BC0"/>
+        <text class="tx tx-3" x="244" y="394" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">C</text>
+        <text class="tx tx-3" x="244" y="419" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#222222">C (Basic)</text>
+        <text class="tx tx-3" x="244" y="434" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#555555">Core Logic</text>
 
         <rect x="310" y="370" width="110" height="74" rx="14" fill="#FDE6E1" stroke="#F3CCC3"/>
-        <ellipse cx="365" cy="385.5" rx="7.5" ry="2.8" fill="#2F6F8F"/>
-        <path d="M357.5 385.5 L357.5 397 C357.5 398.6, 360.8 399.8, 365 399.8 C369.2 399.8, 372.5 398.6, 372.5 397 L372.5 385.5" fill="none" stroke="#2F6F8F" stroke-width="1.5"/>
-        <path d="M357.5 391.5 C357.5 393.1, 360.8 394.3, 365 394.3 C369.2 394.3, 372.5 393.1, 372.5 391.5" fill="none" stroke="#2F6F8F" stroke-width="1.4"/>
-        <text class="tx tx-3" x="365" y="420" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#222222">SQL</text>
-        <text class="tx tx-3" x="365" y="434" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#555555">Data Queries</text>
+        <ellipse cx="365" cy="384.5" rx="7.5" ry="2.8" fill="#2F6F8F"/>
+        <path d="M357.5 384.5 L357.5 396 C357.5 397.6, 360.8 398.8, 365 398.8 C369.2 398.8, 372.5 397.6, 372.5 396 L372.5 384.5" fill="none" stroke="#2F6F8F" stroke-width="1.5"/>
+        <path d="M357.5 390.5 C357.5 392.1, 360.8 393.3, 365 393.3 C369.2 393.3, 372.5 392.1, 372.5 390.5" fill="none" stroke="#2F6F8F" stroke-width="1.4"/>
+        <text class="tx tx-3" x="365" y="419" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#222222">SQL</text>
+        <text class="tx tx-3" x="365" y="434" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#555555">Data Queries</text>
       </g>
 
       <!-- Card 02: Deep Learning -->
       <g>
         <rect x="460" y="302" width="392" height="160" rx="22" fill="#FBFDFF" stroke="#CFE3F4" stroke-width="1.2"/>
         <rect x="480" y="322" width="34" height="4" rx="2" fill="#99D0F7"/>
-        <text class="tx tx-3" x="524" y="328" font-family="'Cascadia Editorial', 'Cascadia Mono', ui-monospace, Consolas, monospace" font-size="11" fill="#666666">02</text>
+        <text class="tx tx-3" x="524" y="328" font-family="'Cascadia Editorial', 'Cascadia Mono', ui-monospace, Consolas, monospace" font-size="11.5" fill="#666666">02</text>
         <circle cx="826" cy="324" r="4" fill="#3499CD"/>
         <text class="tx tx-3" x="480" y="355" font-family="'Pop Heavy Display', 'Montserrat ExtraBold', 'Plus Jakarta Sans', 'Segoe UI Black', 'Inter', Arial, sans-serif" font-size="22" font-weight="900" fill="#222222" letter-spacing="-0.3">Deep Learning</text>
 
         <!-- 4 Mini Bento Tile Cards (82x74) -->
         <rect x="480" y="370" width="82" height="74" rx="14" fill="#EAF5FD" stroke="#CBE3F4"/>
-        <circle cx="515" cy="388" r="2" fill="#3499CD"/>
-        <circle cx="515" cy="396" r="2" fill="#3499CD"/>
-        <circle cx="526" cy="392" r="2.2" fill="#FF5F26"/>
-        <line x1="517" y1="388.5" x2="524" y2="391.5" stroke="#7EB4DC" stroke-width="1.2"/>
-        <line x1="517" y1="395.5" x2="524" y2="392.5" stroke="#7EB4DC" stroke-width="1.2"/>
-        <text class="tx tx-3" x="521" y="418" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#222222">Neural</text>
-        <text class="tx tx-3" x="521" y="431" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#222222">Networks</text>
+        <circle cx="515" cy="387" r="2" fill="#3499CD"/>
+        <circle cx="515" cy="395" r="2" fill="#3499CD"/>
+        <circle cx="526" cy="391" r="2.2" fill="#FF5F26"/>
+        <line x1="517" y1="387.5" x2="524" y2="390.5" stroke="#7EB4DC" stroke-width="1.2"/>
+        <line x1="517" y1="394.5" x2="524" y2="391.5" stroke="#7EB4DC" stroke-width="1.2"/>
+        <text class="tx tx-3" x="521" y="417" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#222222">Neural</text>
+        <text class="tx tx-3" x="521" y="431" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#222222">Networks</text>
 
         <rect x="570" y="370" width="82" height="74" rx="14" fill="#EAF5FD" stroke="#CBE3F4"/>
-        <rect x="604" y="384" width="6" height="6" rx="1.2" fill="#3499CD"/>
-        <rect x="612" y="384" width="6" height="6" rx="1.2" fill="#99D0F7"/>
-        <rect x="604" y="392" width="6" height="6" rx="1.2" fill="#99D0F7"/>
-        <rect x="612" y="392" width="6" height="6" rx="1.2" fill="#3499CD"/>
-        <text class="tx tx-3" x="611" y="420" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#222222">CNN</text>
-        <text class="tx tx-3" x="611" y="434" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#555555">Spatial</text>
+        <rect x="604" y="383" width="6" height="6" rx="1.2" fill="#3499CD"/>
+        <rect x="612" y="383" width="6" height="6" rx="1.2" fill="#99D0F7"/>
+        <rect x="604" y="391" width="6" height="6" rx="1.2" fill="#99D0F7"/>
+        <rect x="612" y="391" width="6" height="6" rx="1.2" fill="#3499CD"/>
+        <text class="tx tx-3" x="611" y="419" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#222222">CNN</text>
+        <text class="tx tx-3" x="611" y="434" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#555555">Spatial</text>
 
         <rect x="660" y="370" width="82" height="74" rx="14" fill="#EAF5FD" stroke="#CBE3F4"/>
-        <path d="M695 393 A6 6 0 1 1 704 393" fill="none" stroke="#3499CD" stroke-width="1.8" stroke-linecap="round"/>
-        <circle cx="704" cy="393" r="2" fill="#FF5F26"/>
-        <text class="tx tx-3" x="701" y="420" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#222222">RNN</text>
-        <text class="tx tx-3" x="701" y="434" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#555555">Sequence</text>
+        <path d="M695 392 A6 6 0 1 1 704 392" fill="none" stroke="#3499CD" stroke-width="1.8" stroke-linecap="round"/>
+        <circle cx="704" cy="392" r="2" fill="#FF5F26"/>
+        <text class="tx tx-3" x="701" y="419" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#222222">RNN</text>
+        <text class="tx tx-3" x="701" y="434" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#555555">Sequence</text>
 
         <rect x="750" y="370" width="82" height="74" rx="14" fill="#EAF5FD" stroke="#CBE3F4"/>
-        <circle cx="785" cy="392" r="2.2" fill="#3499CD"/>
-        <circle cx="796" cy="387" r="1.8" fill="#FF5F26"/>
-        <circle cx="796" cy="397" r="1.8" fill="#E9BC3C"/>
-        <line x1="787" y1="391" x2="794" y2="387.8" stroke="#7EB4DC" stroke-width="1.2"/>
-        <line x1="787" y1="393" x2="794" y2="396.2" stroke="#7EB4DC" stroke-width="1.2"/>
-        <text class="tx tx-3" x="791" y="420" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="600" fill="#222222">Transformers</text>
-        <text class="tx tx-3" x="791" y="434" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#555555">Attention</text>
+        <circle cx="785" cy="391" r="2.2" fill="#3499CD"/>
+        <circle cx="796" cy="386" r="1.8" fill="#FF5F26"/>
+        <circle cx="796" cy="396" r="1.8" fill="#E9BC3C"/>
+        <line x1="787" y1="390" x2="794" y2="386.8" stroke="#7EB4DC" stroke-width="1.2"/>
+        <line x1="787" y1="392" x2="794" y2="395.2" stroke="#7EB4DC" stroke-width="1.2"/>
+        <text class="tx tx-3" x="791" y="419" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.8" font-weight="600" fill="#222222">Transformers</text>
+        <text class="tx tx-3" x="791" y="434" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#555555">Attention</text>
       </g>
 
       <!-- BENTO ROW 2: Machine Learning (3 Structured Specialty Cards: 03A, 03B, 03C) -->
@@ -182,32 +182,32 @@
       <g>
         <rect x="48" y="480" width="256" height="284" rx="22" fill="#FFFDF7" stroke="#EBDDB6" stroke-width="1.2"/>
         <rect x="68" y="500" width="34" height="4" rx="2" fill="#E9BC3C"/>
-        <text class="tx tx-4" x="112" y="506" font-family="'Cascadia Editorial', 'Cascadia Mono', ui-monospace, Consolas, monospace" font-size="10" fill="#666666">03A · MACHINE LEARNING</text>
+        <text class="tx tx-4" x="112" y="506" font-family="'Cascadia Editorial', 'Cascadia Mono', ui-monospace, Consolas, monospace" font-size="10.5" fill="#666666">03A · MACHINE LEARNING</text>
         <circle cx="278" cy="502" r="4" fill="#E9BC3C"/>
         <text class="tx tx-4" x="68" y="534" font-family="'Pop Heavy Display', 'Montserrat ExtraBold', 'Plus Jakarta Sans', 'Segoe UI Black', 'Inter', Arial, sans-serif" font-size="16" font-weight="900" fill="#222222" letter-spacing="-0.15">Foundations &amp; Data Prep</text>
 
-        <!-- 5 Clean Icon Rows -->
+        <!-- 5 Clean Icon Rows (Enlarged Readable Content Font) -->
         <line x1="68" y1="548" x2="284" y2="548" stroke="#F1E7CA" stroke-width="1"/>
         <polygon points="76,563 80,570 72,570" fill="#D49A1A"/>
         <circle cx="83" cy="567" r="2.7" fill="none" stroke="#3499CD" stroke-width="1.3"/>
-        <text class="tx tx-4" x="93" y="564" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#222222">Supervised &amp; Unsupervised</text>
-        <text class="tx tx-4" x="93" y="577" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#222222">Learning</text>
+        <text class="tx tx-4" x="93" y="564" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.2" font-weight="600" fill="#222222">Supervised &amp; Unsupervised</text>
+        <text class="tx tx-4" x="93" y="578" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.2" font-weight="600" fill="#222222">Learning</text>
 
         <line x1="68" y1="590" x2="284" y2="590" stroke="#F1E7CA" stroke-width="1"/>
         <polygon points="71,606 81,606 77.5,611 77.5,616 74.5,616 74.5,611" fill="#3499CD"/>
-        <text class="tx tx-4" x="93" y="615" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#222222">Data Preprocessing</text>
+        <text class="tx tx-4" x="93" y="615" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#222222">Data Preprocessing</text>
 
         <line x1="68" y1="632" x2="284" y2="632" stroke="#F1E7CA" stroke-width="1"/>
         <rect x="71" y="651" width="2.8" height="5" rx="0.8" fill="#5D7352"/>
         <rect x="75" y="648" width="2.8" height="8" rx="0.8" fill="#D49A1A"/>
         <rect x="79" y="645" width="2.8" height="11" rx="0.8" fill="#FF5F26"/>
-        <text class="tx tx-5" x="93" y="657" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#222222">EDA</text>
+        <text class="tx tx-5" x="93" y="657" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#222222">EDA</text>
 
         <line x1="68" y1="674" x2="284" y2="674" stroke="#F1E7CA" stroke-width="1"/>
         <circle cx="75.5" cy="695" r="2.2" fill="#3499CD"/>
         <circle cx="81" cy="700" r="2.2" fill="#FF5F26"/>
         <circle cx="75.5" cy="701.5" r="1.8" fill="#5D7352"/>
-        <text class="tx tx-5" x="93" y="699" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#222222">Clustering</text>
+        <text class="tx tx-5" x="93" y="699" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#222222">Clustering</text>
 
         <line x1="68" y1="716" x2="284" y2="716" stroke="#F1E7CA" stroke-width="1"/>
         <circle cx="76" cy="737" r="3.4" fill="none" stroke="#5D7352" stroke-width="1.6"/>
@@ -215,14 +215,14 @@
         <line x1="76" y1="740.6" x2="76" y2="742.4" stroke="#5D7352" stroke-width="1.5"/>
         <line x1="70.6" y1="737" x2="72.4" y2="737" stroke="#5D7352" stroke-width="1.5"/>
         <line x1="79.6" y1="737" x2="81.4" y2="737" stroke="#5D7352" stroke-width="1.5"/>
-        <text class="tx tx-5" x="93" y="741" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#222222">Feature Engineering</text>
+        <text class="tx tx-5" x="93" y="741" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#222222">Feature Engineering</text>
       </g>
 
       <!-- Card 03B: Core ML Algorithms -->
       <g>
         <rect x="322" y="480" width="256" height="284" rx="22" fill="#FFFDF7" stroke="#EBDDB6" stroke-width="1.2"/>
         <rect x="342" y="500" width="34" height="4" rx="2" fill="#E9BC3C"/>
-        <text class="tx tx-4" x="386" y="506" font-family="'Cascadia Editorial', 'Cascadia Mono', ui-monospace, Consolas, monospace" font-size="10" fill="#666666">03B · MACHINE LEARNING</text>
+        <text class="tx tx-4" x="386" y="506" font-family="'Cascadia Editorial', 'Cascadia Mono', ui-monospace, Consolas, monospace" font-size="10.5" fill="#666666">03B · MACHINE LEARNING</text>
         <circle cx="552" cy="502" r="4" fill="#E9BC3C"/>
         <text class="tx tx-4" x="342" y="534" font-family="'Pop Heavy Display', 'Montserrat ExtraBold', 'Plus Jakarta Sans', 'Segoe UI Black', 'Inter', Arial, sans-serif" font-size="16" font-weight="900" fill="#222222" letter-spacing="-0.15">Core ML Algorithms</text>
 
@@ -230,18 +230,18 @@
         <line x1="342" y1="548" x2="558" y2="548" stroke="#F1E7CA" stroke-width="1"/>
         <polyline points="345,573 349,569 352,570.5 357,563.5" fill="none" stroke="#D49A1A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
         <circle cx="357" cy="563.5" r="1.4" fill="#FF5F26"/>
-        <text class="tx tx-4" x="367" y="573" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#222222">Regression</text>
+        <text class="tx tx-4" x="367" y="573" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#222222">Regression</text>
 
         <line x1="342" y1="590" x2="558" y2="590" stroke="#F1E7CA" stroke-width="1"/>
         <circle cx="348" cy="607" r="2" fill="#FF5F26"/>
         <circle cx="355" cy="614" r="2" fill="#3499CD"/>
         <line x1="347" y1="614.5" x2="356" y2="606.5" stroke="#222222" stroke-width="1.2" stroke-linecap="round"/>
-        <text class="tx tx-4" x="367" y="615" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#222222">Classification</text>
+        <text class="tx tx-4" x="367" y="615" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#222222">Classification</text>
 
         <line x1="342" y1="632" x2="558" y2="632" stroke="#F1E7CA" stroke-width="1"/>
         <path d="M345 656 C349 656, 350 648, 356 648" fill="none" stroke="#FF5F26" stroke-width="1.6" stroke-linecap="round"/>
         <line x1="345" y1="657" x2="356" y2="647" stroke="#3499CD" stroke-width="1" stroke-dasharray="2 1.5"/>
-        <text class="tx tx-5" x="367" y="657" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.8" font-weight="600" fill="#222222">Linear &amp; Logistic Regression</text>
+        <text class="tx tx-5" x="367" y="657" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.8" font-weight="600" fill="#222222">Linear &amp; Logistic Regression</text>
 
         <line x1="342" y1="674" x2="558" y2="674" stroke="#F1E7CA" stroke-width="1"/>
         <circle cx="351" cy="691" r="1.8" fill="#D49A1A"/>
@@ -249,21 +249,21 @@
         <line x1="351" y1="693" x2="354.5" y2="698.5" stroke="#D49A1A" stroke-width="1.2"/>
         <circle cx="347.5" cy="699.5" r="1.6" fill="#D49A1A"/>
         <circle cx="354.5" cy="699.5" r="1.6" fill="#D49A1A"/>
-        <text class="tx tx-5" x="367" y="699" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#222222">Decision Trees</text>
+        <text class="tx tx-5" x="367" y="699" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#222222">Decision Trees</text>
 
         <line x1="342" y1="716" x2="558" y2="716" stroke="#F1E7CA" stroke-width="1"/>
         <polygon points="348,732 351.5,739 344.5,739" fill="#5D7352"/>
         <polygon points="354,734 357.5,741 350.5,741" fill="#7EA16B"/>
         <line x1="348" y1="739" x2="348" y2="742" stroke="#5D7352" stroke-width="1.2"/>
         <line x1="354" y1="741" x2="354" y2="743" stroke="#5D7352" stroke-width="1.2"/>
-        <text class="tx tx-5" x="367" y="741" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#222222">Random Forest</text>
+        <text class="tx tx-5" x="367" y="741" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#222222">Random Forest</text>
       </g>
 
       <!-- Card 03C: Tuning & Evaluation -->
       <g>
         <rect x="596" y="480" width="256" height="284" rx="22" fill="#FFFDF7" stroke="#EBDDB6" stroke-width="1.2"/>
         <rect x="616" y="500" width="34" height="4" rx="2" fill="#E9BC3C"/>
-        <text class="tx tx-4" x="660" y="506" font-family="'Cascadia Editorial', 'Cascadia Mono', ui-monospace, Consolas, monospace" font-size="10" fill="#666666">03C · MACHINE LEARNING</text>
+        <text class="tx tx-4" x="660" y="506" font-family="'Cascadia Editorial', 'Cascadia Mono', ui-monospace, Consolas, monospace" font-size="10.5" fill="#666666">03C · MACHINE LEARNING</text>
         <circle cx="826" cy="502" r="4" fill="#E9BC3C"/>
         <text class="tx tx-4" x="616" y="534" font-family="'Pop Heavy Display', 'Montserrat ExtraBold', 'Plus Jakarta Sans', 'Segoe UI Black', 'Inter', Arial, sans-serif" font-size="16" font-weight="900" fill="#222222" letter-spacing="-0.15">Tuning &amp; Evaluation</text>
 
@@ -274,19 +274,19 @@
         <line x1="623" y1="575" x2="630" y2="568" stroke="#999999" stroke-width="1" stroke-dasharray="1.5 1.5"/>
         <circle cx="621" cy="566" r="1.4" fill="#FF5F26"/>
         <circle cx="628" cy="573" r="1.4" fill="#3499CD"/>
-        <text class="tx tx-4" x="641" y="573" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#222222">SVM</text>
+        <text class="tx tx-4" x="641" y="573" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#222222">SVM</text>
 
         <line x1="616" y1="590" x2="832" y2="590" stroke="#F1E7CA" stroke-width="1"/>
         <line x1="621" y1="611" x2="629" y2="611" stroke="#3499CD" stroke-width="1.3"/>
         <line x1="625" y1="607" x2="625" y2="615" stroke="#3499CD" stroke-width="1.3"/>
         <circle cx="621" cy="607.5" r="1.4" fill="#FF5F26"/>
         <circle cx="629" cy="614.5" r="1.4" fill="#D49A1A"/>
-        <text class="tx tx-4" x="641" y="615" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#222222">K-Means</text>
+        <text class="tx tx-4" x="641" y="615" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#222222">K-Means</text>
 
         <line x1="616" y1="632" x2="832" y2="632" stroke="#F1E7CA" stroke-width="1"/>
         <circle cx="625" cy="653" r="5" fill="none" stroke="#5D7352" stroke-width="1.4"/>
         <polyline points="622.5,653 624.3,655 627.8,651" fill="none" stroke="#5D7352" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <text class="tx tx-5" x="641" y="657" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#222222">Model Evaluation</text>
+        <text class="tx tx-5" x="641" y="657" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#222222">Model Evaluation</text>
 
         <line x1="616" y1="674" x2="832" y2="674" stroke="#F1E7CA" stroke-width="1"/>
         <rect x="620" y="689" width="4" height="3.5" rx="0.8" fill="#FF5F26"/>
@@ -295,14 +295,14 @@
         <rect x="625" y="693.5" width="4" height="3.5" rx="0.8" fill="#3499CD"/>
         <rect x="620" y="698" width="4" height="3.5" rx="0.8" fill="#3499CD"/>
         <rect x="625" y="698" width="4" height="3.5" rx="0.8" fill="#FF5F26"/>
-        <text class="tx tx-5" x="641" y="699" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#222222">Cross-Validation</text>
+        <text class="tx tx-5" x="641" y="699" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#222222">Cross-Validation</text>
 
         <line x1="616" y1="716" x2="832" y2="716" stroke="#F1E7CA" stroke-width="1"/>
         <line x1="620" y1="734.5" x2="630" y2="734.5" stroke="#222222" stroke-width="1.3" stroke-linecap="round"/>
         <circle cx="626.5" cy="734.5" r="1.9" fill="#FF5F26"/>
         <line x1="620" y1="739.5" x2="630" y2="739.5" stroke="#222222" stroke-width="1.3" stroke-linecap="round"/>
         <circle cx="623" cy="739.5" r="1.9" fill="#3499CD"/>
-        <text class="tx tx-5" x="641" y="741" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#222222">Hyperparameter Tuning</text>
+        <text class="tx tx-5" x="641" y="741" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#222222">Hyperparameter Tuning</text>
       </g>
 
       <!-- =====================================================================
@@ -315,22 +315,25 @@
         L
       </text>
 
-      <!-- Left Editorial Column -->
+      <!-- Left Editorial Column (Enlarged Readable Description) -->
       <text class="tx tx-5" x="48" y="890" font-family="'Pop Heavy Display', 'Montserrat ExtraBold', 'Plus Jakarta Sans', 'Segoe UI Black', 'Inter', Arial, sans-serif" font-size="44" font-weight="900" fill="#222222" letter-spacing="-0.7">
         Libraries
       </text>
       <text class="tx tx-5" x="48" y="938" font-family="'Pop Heavy Display', 'Montserrat ExtraBold', 'Plus Jakarta Sans', 'Segoe UI Black', 'Inter', Arial, sans-serif" font-size="44" font-weight="900" fill="#222222" letter-spacing="-0.7">
         &amp; Tools
       </text>
-      <text class="tx tx-6" x="48" y="978" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#555555">
-        Data science libraries, deep learning
+      <text class="tx tx-6" x="48" y="978" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#444444">
+        Data science libraries,
       </text>
-      <text class="tx tx-6" x="48" y="998" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#555555">
-        frameworks &amp; developer workflow.
+      <text class="tx tx-6" x="48" y="1000" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#444444">
+        deep learning frameworks
       </text>
-      <circle cx="56" cy="1032" r="7" fill="#FF5F26"/>
-      <circle cx="78" cy="1032" r="7" fill="#E9BC3C"/>
-      <circle cx="100" cy="1032" r="7" fill="#99D0F7"/>
+      <text class="tx tx-6" x="48" y="1022" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#444444">
+        &amp; developer workflow.
+      </text>
+      <circle cx="56" cy="1056" r="7" fill="#FF5F26"/>
+      <circle cx="78" cy="1056" r="7" fill="#E9BC3C"/>
+      <circle cx="100" cy="1056" r="7" fill="#99D0F7"/>
 
       <!-- Right Column: 1px solid #222 Rows + Crisp Tool Icon Pills -->
       <!-- ROW 1: Data Analysis (Pandas, NumPy, Matplotlib) -->
@@ -341,19 +344,19 @@
         <rect x="504" y="879" width="4" height="15" rx="1.5" fill="#150458"/>
         <rect x="510" y="883" width="4" height="11" rx="1.5" fill="#E70488"/>
         <rect x="516" y="877" width="4" height="17" rx="1.5" fill="#FFCA00"/>
-        <text class="tx tx-6" x="528" y="891" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#222222">Pandas</text>
+        <text class="tx tx-6" x="528" y="892" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#222222">Pandas</text>
 
         <rect x="606" y="868" width="108" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
         <polygon points="627,878 635,882 627,886 619,882" fill="#4DABCF"/>
         <polygon points="619,883.5 626.5,887.5 626.5,895.5 619,891.5" fill="#4D77CF"/>
         <polygon points="635,883.5 627.5,887.5 627.5,895.5 635,891.5" fill="#3259A8"/>
-        <text class="tx tx-6" x="643" y="891" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#222222">NumPy</text>
+        <text class="tx tx-6" x="643" y="892" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#222222">NumPy</text>
 
         <rect x="724" y="868" width="128" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
         <circle cx="745" cy="887" r="8.5" fill="#FAF1DC" stroke="#11557C" stroke-width="1.4"/>
         <path d="M745 887 L745 878.5 A8.5 8.5 0 0 1 753 890 Z" fill="#FF5F26"/>
         <path d="M745 887 L753 890 A8.5 8.5 0 0 1 739 893.5 Z" fill="#5D7352"/>
-        <text class="tx tx-6" x="760" y="891" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#222222">Matplotlib</text>
+        <text class="tx tx-6" x="760" y="892" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#222222">Matplotlib</text>
       </g>
 
       <!-- ROW 2: ML & DL (Scikit-learn, TensorFlow, PyTorch) -->
@@ -364,17 +367,17 @@
         <ellipse cx="508" cy="973" rx="9" ry="6.5" transform="rotate(-22 508 973)" fill="#F7931E"/>
         <circle cx="513" cy="970.5" r="4.2" fill="#3499CD"/>
         <path d="M501.5 974.5 C504.5 977, 510 977.5, 514 975" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round"/>
-        <text class="tx tx-6" x="524" y="977" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#222222">Scikit-learn</text>
+        <text class="tx tx-6" x="524" y="978" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#222222">Scikit-learn</text>
 
         <rect x="618" y="954" width="124" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
         <path d="M639 964 L647 968.5 L647 973 L642 970 L642 981 L639 982.5 Z" fill="#FF6F00"/>
         <path d="M637.5 964 L629.5 968.5 L629.5 973 L634.5 970 L634.5 981 L637.5 982.5 Z" fill="#FFA800"/>
-        <text class="tx tx-6" x="655" y="977" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#222222">TensorFlow</text>
+        <text class="tx tx-6" x="655" y="978" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#222222">TensorFlow</text>
 
         <rect x="750" y="954" width="102" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
         <path d="M769 965 C764.5 969, 762.5 973, 764 977.5 C765.5 981.5, 770 983, 773.5 980.5 C776.5 978.5, 776.5 973, 773 970" fill="none" stroke="#EE4C2C" stroke-width="2.1" stroke-linecap="round"/>
         <circle cx="771.5" cy="965.5" r="1.7" fill="#EE4C2C"/>
-        <text class="tx tx-6" x="783" y="977" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#222222">PyTorch</text>
+        <text class="tx tx-6" x="783" y="978" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#222222">PyTorch</text>
       </g>
 
       <!-- ROW 3: Environments (VS Code, Jupyter Notebook) -->
@@ -384,13 +387,13 @@
         <rect x="488" y="1040" width="116" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
         <path d="M510 1050 L516 1052.8 L516 1065.2 L510 1068 L503 1061 L510 1056.5 Z" fill="#007ACC"/>
         <path d="M503 1054.5 L510 1061 L503 1063.5 Z" fill="#1F9CF0"/>
-        <text class="tx tx-6" x="524" y="1063" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#222222">VS Code</text>
+        <text class="tx tx-6" x="524" y="1064" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#222222">VS Code</text>
 
         <rect x="616" y="1040" width="176" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
         <ellipse cx="639" cy="1059" rx="8.5" ry="4.2" fill="none" stroke="#F37626" stroke-width="1.8"/>
         <circle cx="647" cy="1052.5" r="1.8" fill="#767677"/>
         <circle cx="631" cy="1065.5" r="1.6" fill="#767677"/>
-        <text class="tx tx-6" x="655" y="1063" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#222222">Jupyter Notebook</text>
+        <text class="tx tx-6" x="655" y="1064" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#222222">Jupyter Notebook</text>
       </g>
 
       <!-- ROW 4: Version Control (Git, GitHub) -->
@@ -403,12 +406,12 @@
         <circle cx="507" cy="1138" r="2.2" fill="#F05032"/>
         <circle cx="507" cy="1152" r="2.2" fill="#F05032"/>
         <circle cx="514" cy="1152" r="2.2" fill="#F05032"/>
-        <text class="tx tx-7" x="524" y="1149" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#222222">Git</text>
+        <text class="tx tx-7" x="524" y="1150" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#222222">Git</text>
 
         <rect x="590" y="1126" width="114" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
         <circle cx="611" cy="1145" r="8.5" fill="#222222"/>
         <path d="M608 1149.5 L608 1146.8 C605.5 1146.8, 605.5 1142.5, 608 1141.8 C608 1140.2, 608.8 1140.2, 609.6 1141 C610.4 1140.6, 612 1140.6, 612.8 1141 C613.6 1140.2, 614.4 1140.2, 614.4 1141.8 C616.8 1142.5, 616.8 1146.8, 614.4 1146.8 L614.4 1149.5" fill="#FFFFFF"/>
-        <text class="tx tx-7" x="627" y="1149" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#222222">GitHub</text>
+        <text class="tx tx-7" x="627" y="1150" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#222222">GitHub</text>
       </g>
 
       <!-- ROW 5: AI & BI Tools (Ollama, Power BI) -->
@@ -420,13 +423,13 @@
         <circle cx="508.3" cy="1230.5" r="1.1" fill="#222222"/>
         <circle cx="512.7" cy="1230.5" r="1.1" fill="#222222"/>
         <ellipse cx="510.5" cy="1233.8" rx="2.3" ry="1.5" fill="none" stroke="#222222" stroke-width="1.1"/>
-        <text class="tx tx-7" x="526" y="1235" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#222222">Ollama</text>
+        <text class="tx tx-7" x="526" y="1236" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#222222">Ollama</text>
 
         <rect x="606" y="1212" width="118" height="38" rx="19" fill="#FFFFFF" stroke="#E0E0E0"/>
         <rect x="622" y="1231" width="4" height="8" rx="1.2" fill="#D68808"/>
         <rect x="627.5" y="1227" width="4" height="12" rx="1.2" fill="#E8A80D"/>
         <rect x="633" y="1223" width="4" height="16" rx="1.2" fill="#F2C811"/>
-        <text class="tx tx-7" x="645" y="1235" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#222222">Power BI</text>
+        <text class="tx tx-7" x="645" y="1236" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#222222">Power BI</text>
       </g>
       <line x1="312" y1="1274" x2="852" y2="1274" stroke="#222222" stroke-width="1"/>
 
@@ -449,31 +452,31 @@
 
       <!-- Node 01: Coral Orange #FF5F26 -->
       <circle cx="143" cy="1440" r="8.5" fill="#FF5F26"/>
-      <text class="tx tx-7" x="143" y="1474" text-anchor="middle" font-family="'Cascadia Editorial', 'Cascadia Mono', ui-monospace, Consolas, monospace" font-size="12" fill="#555555">01</text>
+      <text class="tx tx-7" x="143" y="1475" text-anchor="middle" font-family="'Cascadia Editorial', 'Cascadia Mono', ui-monospace, Consolas, monospace" font-size="13" fill="#555555">01</text>
       <text class="tx tx-7" x="143" y="1506" text-anchor="middle" font-family="'Pop Heavy Display', 'Montserrat ExtraBold', 'Plus Jakarta Sans', 'Segoe UI Black', 'Inter', Arial, sans-serif" font-size="19" font-weight="900" fill="#222222" letter-spacing="-0.2">Machine Learning</text>
       <text class="tx tx-7" x="143" y="1531" text-anchor="middle" font-family="'Pop Heavy Display', 'Montserrat ExtraBold', 'Plus Jakarta Sans', 'Segoe UI Black', 'Inter', Arial, sans-serif" font-size="19" font-weight="900" fill="#222222" letter-spacing="-0.2">Algorithms</text>
-      <text class="tx tx-7" x="143" y="1560" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#444444">Models &amp; evaluation</text>
+      <text class="tx tx-7" x="143" y="1561" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#444444">Models &amp; evaluation</text>
 
       <!-- Node 02: Marigold Yellow #E9BC3C -->
       <circle cx="348" cy="1440" r="8.5" fill="#E9BC3C"/>
-      <text class="tx tx-7" x="348" y="1474" text-anchor="middle" font-family="'Cascadia Editorial', 'Cascadia Mono', ui-monospace, Consolas, monospace" font-size="12" fill="#555555">02</text>
+      <text class="tx tx-7" x="348" y="1475" text-anchor="middle" font-family="'Cascadia Editorial', 'Cascadia Mono', ui-monospace, Consolas, monospace" font-size="13" fill="#555555">02</text>
       <text class="tx tx-7" x="348" y="1506" text-anchor="middle" font-family="'Pop Heavy Display', 'Montserrat ExtraBold', 'Plus Jakarta Sans', 'Segoe UI Black', 'Inter', Arial, sans-serif" font-size="19" font-weight="900" fill="#222222" letter-spacing="-0.2">Deep Learning</text>
       <text class="tx tx-7" x="348" y="1531" text-anchor="middle" font-family="'Pop Heavy Display', 'Montserrat ExtraBold', 'Plus Jakarta Sans', 'Segoe UI Black', 'Inter', Arial, sans-serif" font-size="19" font-weight="900" fill="#222222" letter-spacing="-0.2">Fundamentals</text>
-      <text class="tx tx-7" x="348" y="1560" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#444444">CNN, RNN &amp; Transformers</text>
+      <text class="tx tx-7" x="348" y="1561" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#444444">CNN, RNN &amp; Transformers</text>
 
       <!-- Node 03: Sky Blue #99D0F7 -->
       <circle cx="552" cy="1440" r="8.5" fill="#99D0F7"/>
-      <text class="tx tx-7" x="552" y="1474" text-anchor="middle" font-family="'Cascadia Editorial', 'Cascadia Mono', ui-monospace, Consolas, monospace" font-size="12" fill="#555555">03</text>
+      <text class="tx tx-7" x="552" y="1475" text-anchor="middle" font-family="'Cascadia Editorial', 'Cascadia Mono', ui-monospace, Consolas, monospace" font-size="13" fill="#555555">03</text>
       <text class="tx tx-7" x="552" y="1506" text-anchor="middle" font-family="'Pop Heavy Display', 'Montserrat ExtraBold', 'Plus Jakarta Sans', 'Segoe UI Black', 'Inter', Arial, sans-serif" font-size="19" font-weight="900" fill="#222222" letter-spacing="-0.2">Real-world AI</text>
       <text class="tx tx-7" x="552" y="1531" text-anchor="middle" font-family="'Pop Heavy Display', 'Montserrat ExtraBold', 'Plus Jakarta Sans', 'Segoe UI Black', 'Inter', Arial, sans-serif" font-size="19" font-weight="900" fill="#222222" letter-spacing="-0.2">Problem Solving</text>
-      <text class="tx tx-7" x="552" y="1560" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#444444">Practical data workflows</text>
+      <text class="tx tx-7" x="552" y="1561" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#444444">Practical data workflows</text>
 
       <!-- Node 04: Charcoal #222222 -->
       <circle cx="757" cy="1440" r="8.5" fill="#222222"/>
-      <text class="tx tx-7" x="757" y="1474" text-anchor="middle" font-family="'Cascadia Editorial', 'Cascadia Mono', ui-monospace, Consolas, monospace" font-size="12" fill="#555555">04</text>
+      <text class="tx tx-7" x="757" y="1475" text-anchor="middle" font-family="'Cascadia Editorial', 'Cascadia Mono', ui-monospace, Consolas, monospace" font-size="13" fill="#555555">04</text>
       <text class="tx tx-7" x="757" y="1506" text-anchor="middle" font-family="'Pop Heavy Display', 'Montserrat ExtraBold', 'Plus Jakarta Sans', 'Segoe UI Black', 'Inter', Arial, sans-serif" font-size="19" font-weight="900" fill="#222222" letter-spacing="-0.2">Industry-oriented</text>
       <text class="tx tx-7" x="757" y="1531" text-anchor="middle" font-family="'Pop Heavy Display', 'Montserrat ExtraBold', 'Plus Jakarta Sans', 'Segoe UI Black', 'Inter', Arial, sans-serif" font-size="19" font-weight="900" fill="#222222" letter-spacing="-0.2">AI Projects</text>
-      <text class="tx tx-7" x="757" y="1560" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#444444">Reproducible builds</text>
+      <text class="tx tx-7" x="757" y="1561" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#444444">Reproducible builds</text>
 
       <!-- =====================================================================
            BAND 4: #FDE6E1 DAY-MODE BLUSH CLOSING BAND
@@ -485,19 +488,19 @@
       <text class="tx tx-8" x="450" y="1700" text-anchor="middle" font-family="'Pop Heavy Display', 'Montserrat ExtraBold', 'Plus Jakarta Sans', 'Segoe UI Black', 'Inter', Arial, sans-serif" font-size="30" font-weight="900" fill="#222222" letter-spacing="-0.4">
         Every model starts with curiosity &amp; clear thinking
       </text>
-      <text class="tx tx-8" x="450" y="1736" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#444444">
+      <text class="tx tx-8" x="450" y="1736" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15.5" fill="#333333">
         Praveenkumar  ·  Artificial Intelligence &amp; Data Science
       </text>
 
       <!-- Two Pill Badges -->
       <rect x="266" y="1758" width="176" height="38" rx="19" fill="#222222"/>
-      <text class="tx tx-8" x="354" y="1781" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FFFFFF">Python · ML · DL</text>
+      <text class="tx tx-8" x="354" y="1782" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#FFFFFF">Python · ML · DL</text>
 
       <rect x="456" y="1758" width="176" height="38" rx="19" fill="none" stroke="#222222" stroke-width="1.2"/>
-      <text class="tx tx-8" x="544" y="1781" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#222222">Always Learning</text>
+      <text class="tx tx-8" x="544" y="1782" text-anchor="middle" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#222222">Always Learning</text>
     </g>
   </g>
 
   <!-- Subtle Outer Canvas Border -->
-  <rect x="1" y="1" width="898" height="1914" rx="28" fill="none" stroke="#E0E0E0" stroke-width="1.2"/>
+  <rect x="1" y="1" width="898" height="1930" rx="28" fill="none" stroke="#E0E0E0" stroke-width="1.2"/>
 </svg>
